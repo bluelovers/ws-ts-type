@@ -1,0 +1,9 @@
+{
+  "type": {
+    "ITSStringLiteralPrefixed": "export type ITSStringLiteralPrefixed<",
+    "ITSStringLiteralSuffixed": "export type ITSStringLiteralSuffixed<",
+    "ITSStringLiteralPrefixedRecord": "export type ITSStringLiteralPrefixedRecord<",
+    "ITSStringLiteralSuffixedRecord": "export type ITSStringLiteralSuffixedRecord<",
+    "ITSRecordMap": "export type ITSRecordMap<"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "type": {
+    "ITSProxify": "export type ITSProxify<T> = {"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": {
+    "ITSDiff": "export type ITSDiff<T extends keyof any, U extends keyof any",
+    "ITSPickSame": "export type ITSPickSame<T, U> = Pick<T, ITSKeyofSame<T, U>>;",
+    "ITSPickDiff": "export type ITSPickDiff<T, U> = Pick<T, ITSKeyofDiff<T, U>>;",
+    "ITSPickBothSame": "export type ITSPickBothSame<T, U> = Pick<T & U, ITSKeyofBoth",
+    "ITSPickBothDiff": "export type ITSPickBothDiff<T, U> = Pick<T & U, ITSKeyofBoth",
+    "ITSPickBoth": "export type ITSPickBoth<T, U, K extends ITSKeyofBothSame<T, ",
+    "ITSPickMember": "export type ITSPickMember<T, K extends keyof T> = T[K];",
+    "ITSPickNot": "export type ITSPickNot<T, K extends keyof T> = Omit<T, K>;",
+    "ITSOverwrite": "export type ITSOverwrite<T, U> = Omit<T, keyof U> & U;",
+    "ITSMergeBoth": "export type ITSMergeBoth<T, U> = ITSPickBothDiff<T, U> & Pic",
+    "ITSRequiredPick": "export type ITSRequiredPick<T, K extends keyof T = keyof T> ",
+    "ITSPartialPick": "export type ITSPartialPick<T, K extends keyof T = keyof T> =",
+    "ITSPickExtra": "export type ITSPickExtra<T, RK extends keyof T, PK extends E",
+    "ITSPickExtra2": "export type ITSPickExtra2<T, PK extends keyof T, RK extends ",
+    "ITSPickAndPartialOther": "export type ITSPickAndPartialOther<T, RK extends keyof T, PK",
+    "ITSRequiredWith": "export type ITSRequiredWith<T, K extends keyof T> = ITSLogic",
+    "ITSPartialWith": "export type ITSPartialWith<T, K extends keyof T> = ITSLogicI",
+    "ITSRequireAtLeastOne": "export type ITSRequireAtLeastOne<T, Keys extends keyof T = k",
+    "ITSRequireOnlyOne": "export type ITSRequireOnlyOne<T, Keys extends keyof T = keyo",
+    "ITSRecordWithKeysFrom": "export type ITSRecordWithKeysFrom<T extends object, V = unkn"
+  }
+}

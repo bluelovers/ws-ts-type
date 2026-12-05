@@ -1,0 +1,6 @@
+{
+  "type": {
+    "ITSLogicIsUnion": "export type ITSLogicIsUnion<T, Y = true, N = false> = [T] ex",
+    "ITSLogicIsSingleNonUnion01": "export type ITSLogicIsSingleNonUnion01<"
+  }
+}

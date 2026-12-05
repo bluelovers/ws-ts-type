@@ -1,0 +1,14 @@
+{
+  "type": {
+    "ITSKeys": "export type ITSKeys = (string & {}) | (number & {}) | (symbo",
+    "ITSPropertyKey": "export type ITSPropertyKey = (string & {}) | (symbol & {});",
+    "ITSPropertyKeyOrIndex": "export type ITSPropertyKeyOrIndex = ITSPropertyKey | (number",
+    "ITSConstructorLike": "export type ITSConstructorLike<T extends any = any> = new(..",
+    "ITSArrayListMaybeReadonly": "export type ITSArrayListMaybeReadonly<T> = T[] | readonly T[",
+    "ITSValueOrArray": "export type ITSValueOrArray<T> = T | T[];",
+    "ITSValueOrArrayMaybeReadonly": "export type ITSValueOrArrayMaybeReadonly<T> = T | ITSArrayLi",
+    "ITSAnyFunction": "export type ITSAnyFunction = ITSTypeFunction<any>;",
+    "ITSBasicPrimitive": "export type ITSBasicPrimitive = (number & {}) | (string & {}",
+    "ITSNullPrimitive": "export type ITSNullPrimitive = null | undefined;"
+  }
+}

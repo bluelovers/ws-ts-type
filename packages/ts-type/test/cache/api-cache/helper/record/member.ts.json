@@ -1,0 +1,7 @@
+{
+  "type": {
+    "ITSMemberMethods": "export type ITSMemberMethods<T> = ITSPickByType<T, Function,",
+    "ITSKeyofMemberMethods": "export type ITSKeyofMemberMethods<T> = ITSExtractKeyof<ITSMe",
+    "ITSMemberMethodsV12": "export type ITSMemberMethodsV12<"
+  }
+}

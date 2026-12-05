@@ -1,0 +1,6 @@
+{
+  "type": {
+    "ITSToReadonlyArray": "export type ITSToReadonlyArray<T extends ITSArrayListMaybeRe",
+    "ITSToWriteableArray": "export type ITSToWriteableArray<T extends ITSArrayListMaybeR"
+  }
+}

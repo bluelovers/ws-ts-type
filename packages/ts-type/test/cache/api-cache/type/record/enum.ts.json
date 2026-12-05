@@ -1,0 +1,10 @@
+{
+  "type": {
+    "ITSEnumLike": "export type ITSEnumLike<K extends string = string, V extends",
+    "ITSStringEnumLike": "export type ITSStringEnumLike<K extends string = string, V e",
+    "ITSNumberEnumLike": "export type ITSNumberEnumLike<K extends string = string, V e",
+    "ITSStringEnumLikeReverse": "export type ITSStringEnumLikeReverse<K extends string = stri",
+    "ITSNumberEnumLikeReverse": "export type ITSNumberEnumLikeReverse<K extends string = stri",
+    "ITSEnumLikeReverseExcludeNumber": "export type ITSEnumLikeReverseExcludeNumber = ITSReadonlyRec"
+  }
+}

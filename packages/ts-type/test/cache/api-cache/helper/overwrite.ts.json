@@ -1,0 +1,5 @@
+{
+  "type": {
+    "ITSOverwriteThisFunction": "export type ITSOverwriteThisFunction<T extends any, F extend"
+  }
+}

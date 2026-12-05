@@ -1,0 +1,329 @@
+{
+  "generic.ts": {
+    "ITSTypeFunction": "export type ITSTypeFunction<T> = (...args: any[]) => T;",
+    "ITSResolvable": "export type ITSResolvable<R> = R | PromiseLike<R>;"
+  },
+  "helper.ts": {
+    "ITSOverwriteReturnType": "export type ITSOverwriteReturnType<T extends (...args: any[]",
+    "ITSWrapFunctionPromiseLike": "export type ITSWrapFunctionPromiseLike<T extends (...args: a",
+    "ITSWrapFunctionPromise": "export type ITSWrapFunctionPromise<T extends (...args: any[]",
+    "ITSExtendsOf": "export type ITSExtendsOf<T, U> = Extract<T, U>;",
+    "ITSKeyOfArray": "export type ITSKeyOfArray<T extends ITSArrayListMaybeReadonl"
+  },
+  "_build-in.ts": {
+    "ITSParameters": "export type ITSParameters<T extends (...args: any[]) => any>",
+    "ITSConstructorParameters": "export type ITSConstructorParameters<T extends new (...args:",
+    "ITSPartial": "export type ITSPartial<T> = Partial<T>",
+    "ITSPick": "export type ITSPick<T, K extends keyof T = keyof T> = Pick<T",
+    "ITSInstanceType": "export type ITSInstanceType<T extends new (...args: any[]) =",
+    "ITSClassDecorator": "export type ITSClassDecorator = <TFunction extends Function>",
+    "ITSPropertyDecorator": "export type ITSPropertyDecorator = (target: object, property",
+    "ITSMethodDecorator": "export type ITSMethodDecorator = <T>(target: object,",
+    "ITSParameterDecorator": "export type ITSParameterDecorator = (target: object, propert",
+    "ITSNonNullable": "export type ITSNonNullable<T> = NonNullable<T>;"
+  },
+  "helper/conditional.ts": {
+    "ITSHelperIf": "export type ITSHelperIf<C extends boolean, T, U> = C extends",
+    "ITSHelperIfExtends": "export type ITSHelperIfExtends<T, U, IfTrue, IfFalse> = T ex",
+    "ITSHelperIfEquals": "export type ITSHelperIfEquals<T, U, IfTrue, IfFalse> = T ext"
+  },
+  "helper/deep-map.ts": {
+    "ITSDeepPartial": "export type ITSDeepPartial<T> = T extends object",
+    "ITSDeepRequired": "export type ITSDeepRequired<T> = T extends object"
+  },
+  "helper/filter.ts": {
+    "ITSExclude2": "export type ITSExclude2<T, U, R = T> = T extends U ? never :",
+    "ITSExtract2": "export type ITSExtract2<T, U, R = T> = T extends U ? R : nev",
+    "ITSExtractKeyof": "export type ITSExtractKeyof<T, U> = Extract<keyof T, U>;",
+    "ITSExtractArrayLike": "export type ITSExtractArrayLike<A, K extends Extract<keyof A",
+    "ITSKeyofArrayLike": "export type ITSKeyofArrayLike<A> = keyof ITSExtractArrayLike",
+    "ITSExcludeFilterKeysString": "export type ITSExcludeFilterKeysString<T, ExcludeKeys extend",
+    "ITSExcludeFilterKeysPropertyKey": "export type ITSExcludeFilterKeysPropertyKey<T, ExcludeKeys e",
+    "ITSExcludeFilterKeys": "export type ITSExcludeFilterKeys<T, ExcludeKeys extends Prop",
+    "ITSExtractKeysV13": "export type ITSExtractKeysV13<T, IncludeKeys extends Propert"
+  },
+  "helper/infer.ts": {
+    "ITSValueOfMember": "export type ITSValueOfMember<T, K extends keyof T> = T exten",
+    "ITSLengthOf": "export type ITSLengthOf<T extends {"
+  },
+  "helper/intersection.ts": {
+    "ITSUnionToIntersection": "export type ITSUnionToIntersection<U> ="
+  },
+  "helper/key-value.ts": {
+    "ITSValueOf": "export type ITSValueOf<T extends Record<any, any>> = T[keyof",
+    "ITSValueOfUnion": "export type ITSValueOfUnion<",
+    "ITSPickValueOf": "export type ITSPickValueOf<T, K extends keyof T> = ITSValueO",
+    "ITSValueOfIterator": "export type ITSValueOfIterator<T extends ITSIteratorLazy<any",
+    "ITSValueOfMap": "export type ITSValueOfMap<T extends ITSMapLike<any, any>> =",
+    "ITSValueOfArray": "export type ITSValueOfArray<T extends ITSArrayListMaybeReado",
+    "ITSValueOfArrayLike": "export type ITSValueOfArrayLike<T extends ITSArrayListMaybeR"
+  },
+  "helper/number.ts": {
+    "ITSNumberString": "export type ITSNumberString<N extends number | bigint = numb",
+    "ITSUnpackNumberString": "export type ITSUnpackNumberString<S extends string, R = neve",
+    "ITSNumberValue": "export type ITSNumberValue = number | string;",
+    "ITSNumberValue2": "export type ITSNumberValue2 = number | ITSNumberString;"
+  },
+  "helper/overwrite.ts": {
+    "ITSOverwriteThisFunction": "export type ITSOverwriteThisFunction<T extends any, F extend"
+  },
+  "helper/promise.ts": {
+    "ITSAwaitedLazy": "export type ITSAwaitedLazy<T> = T extends PromiseLike<infer ",
+    "ITSAwaitedReturnType": "export type ITSAwaitedReturnType<T extends ITSAnyFunction> ="
+  },
+  "helper/readonly.ts": {
+    "ITSReadonlyPartial": "export type ITSReadonlyPartial<T> = {",
+    "ITSWriteable": "export type ITSWriteable<T> = ITSWriteablePick<T, keyof T>;",
+    "ITSWriteablePick": "export type ITSWriteablePick<T, K extends keyof T = keyof T>",
+    "ITSReadonlyPick": "export type ITSReadonlyPick<T, K extends keyof T = keyof T> ",
+    "ITSWriteableWith": "export type ITSWriteableWith<T, K extends keyof T = keyof T>",
+    "ITSReadonlyWith": "export type ITSReadonlyWith<T, K extends keyof T = keyof T> ",
+    "ITSReadonlyToWriteableArray": "export type ITSReadonlyToWriteableArray<T extends readonly a",
+    "ITSWriteableDeep": "export type ITSWriteableDeep<T, K extends keyof T = keyof T>",
+    "ITSReadonlyDeep": "export type ITSReadonlyDeep<T, K extends keyof T = keyof T> "
+  },
+  "helper/record.ts": {
+    "ITSKeyOfRecordExtractReadonly": "export type ITSKeyOfRecordExtractReadonly<T> = {",
+    "ITSKeyOfRecordExcludeReadonly": "export type ITSKeyOfRecordExcludeReadonly<T> = Exclude<keyof",
+    "ITSKeyIsReadonlyOfRecord": "export type ITSKeyIsReadonlyOfRecord<T, K extends ITSKeyOfRe",
+    "ITSKeyIsNotReadonlyOfRecord": "export type ITSKeyIsNotReadonlyOfRecord<T, K extends ITSKeyO"
+  },
+  "helper/string.ts": {
+    "ITSTemplateLiteralAllowedType": "export type ITSTemplateLiteralAllowedType = string | number ",
+    "ITSToStringLiteralAllowedType": "export type ITSToStringLiteralAllowedType = ITSTemplateLiter",
+    "ITSToStringLiteral": "export type ITSToStringLiteral<T extends ITSToStringLiteralA",
+    "ITSTypeAndStringLiteral": "export type ITSTypeAndStringLiteral<T extends ITSToStringLit",
+    "ITSAndStringLiteral": "export type ITSAndStringLiteral<T extends ITSToStringLiteral",
+    "ITSAndTypeAndStringLiteral": "export type ITSAndTypeAndStringLiteral<T extends ITSToString"
+  },
+  "helper/tuple.ts": {
+    "ITSTupleKeys": "export type ITSTupleKeys<T extends any[]> = Exclude<keyof T,"
+  },
+  "helper/typeof.ts": {
+    "ITSIteratorLazy": "export type ITSIteratorLazy<T extends Iterator<any> | Iterat",
+    "ITSTypeOfIterator": "export type ITSTypeOfIterator<T extends ITSIteratorLazy<any>"
+  },
+  "internal/filter.ts": {},
+  "internal/token.ts": {
+    "I_TypeNever": "export type I_TypeNever<Msg = never> = { readonly [__neverPl",
+    "I_TypeError": "export type I_TypeError<Msg = never> = { readonly [__errorPl"
+  },
+  "logic/any.ts": {
+    "ITSLogicIsAny": "export type ITSLogicIsAny<T, Y = true, N = false> = 0 extend",
+    "ITSLogicNotAny": "export type ITSLogicNotAny<T, Y = true, N = false> = ITSLogi",
+    "ITSLogic_IsUnknown": "export type ITSLogic_IsUnknown<T, Y = true, N = false> = unk",
+    "ITSLogic_IsAnyOrUnknown": "export type ITSLogic_IsAnyOrUnknown<T, Y = true, N = false> ",
+    "ITSLogic_IsAnyOrUnknownOrNever": "export type ITSLogic_IsAnyOrUnknownOrNever<T, Y = true, N = "
+  },
+  "logic/never.ts": {
+    "ITSLogicIsNever": "export type ITSLogicIsNever<T, Y = true, N = false> = [T] ex"
+  },
+  "primitives/literal.ts": {
+    "IPreserveString": "export type IPreserveString<T extends string = string> = T |",
+    "IPreserveString2": "export type IPreserveString2 = string & {};",
+    "IPreserveNumber": "export type IPreserveNumber<T extends number = number> = T |",
+    "IPreserveNumber2": "export type IPreserveNumber2 = number & {};",
+    "IPreserveLiteral": "export type IPreserveLiteral<T> = T & {};"
+  },
+  "type/base.ts": {
+    "ITSKeys": "export type ITSKeys = (string & {}) | (number & {}) | (symbo",
+    "ITSPropertyKey": "export type ITSPropertyKey = (string & {}) | (symbol & {});",
+    "ITSPropertyKeyOrIndex": "export type ITSPropertyKeyOrIndex = ITSPropertyKey | (number",
+    "ITSConstructorLike": "export type ITSConstructorLike<T extends any = any> = new(..",
+    "ITSArrayListMaybeReadonly": "export type ITSArrayListMaybeReadonly<T> = T[] | readonly T[",
+    "ITSValueOrArray": "export type ITSValueOrArray<T> = T | T[];",
+    "ITSValueOrArrayMaybeReadonly": "export type ITSValueOrArrayMaybeReadonly<T> = T | ITSArrayLi",
+    "ITSAnyFunction": "export type ITSAnyFunction = ITSTypeFunction<any>;",
+    "ITSBasicPrimitive": "export type ITSBasicPrimitive = (number & {}) | (string & {}",
+    "ITSNullPrimitive": "export type ITSNullPrimitive = null | undefined;"
+  },
+  "type/generator.ts": {
+    "ITSGenerator": "export type ITSGenerator<T = unknown, TReturn = T, TNext = T",
+    "ITSAsyncGenerator": "export type ITSAsyncGenerator<T = unknown, TReturn = T, TNex"
+  },
+  "type/iterator.ts": {
+    "ITSIterator": "export type ITSIterator<T, TReturn = void, TNext = undefined",
+    "ITSIteratorResult": "export type ITSIteratorResult<T, TReturn = void> = IteratorR"
+  },
+  "type/promise.ts": {
+    "ITSDeferred": "export type ITSDeferred<T> = {",
+    "ITSPromiseSettledResult": "export type ITSPromiseSettledResult<T, E = any> = ITSPromise"
+  },
+  "type/proxy.ts": {
+    "ITSProxify": "export type ITSProxify<T> = {"
+  },
+  "type/record.ts": {
+    "ITSDiff": "export type ITSDiff<T extends keyof any, U extends keyof any",
+    "ITSPickSame": "export type ITSPickSame<T, U> = Pick<T, ITSKeyofSame<T, U>>;",
+    "ITSPickDiff": "export type ITSPickDiff<T, U> = Pick<T, ITSKeyofDiff<T, U>>;",
+    "ITSPickBothSame": "export type ITSPickBothSame<T, U> = Pick<T & U, ITSKeyofBoth",
+    "ITSPickBothDiff": "export type ITSPickBothDiff<T, U> = Pick<T & U, ITSKeyofBoth",
+    "ITSPickBoth": "export type ITSPickBoth<T, U, K extends ITSKeyofBothSame<T, ",
+    "ITSPickMember": "export type ITSPickMember<T, K extends keyof T> = T[K];",
+    "ITSPickNot": "export type ITSPickNot<T, K extends keyof T> = Omit<T, K>;",
+    "ITSOverwrite": "export type ITSOverwrite<T, U> = Omit<T, keyof U> & U;",
+    "ITSMergeBoth": "export type ITSMergeBoth<T, U> = ITSPickBothDiff<T, U> & Pic",
+    "ITSRequiredPick": "export type ITSRequiredPick<T, K extends keyof T = keyof T> ",
+    "ITSPartialPick": "export type ITSPartialPick<T, K extends keyof T = keyof T> =",
+    "ITSPickExtra": "export type ITSPickExtra<T, RK extends keyof T, PK extends E",
+    "ITSPickExtra2": "export type ITSPickExtra2<T, PK extends keyof T, RK extends ",
+    "ITSPickAndPartialOther": "export type ITSPickAndPartialOther<T, RK extends keyof T, PK",
+    "ITSRequiredWith": "export type ITSRequiredWith<T, K extends keyof T> = ITSLogic",
+    "ITSPartialWith": "export type ITSPartialWith<T, K extends keyof T> = ITSLogicI",
+    "ITSRequireAtLeastOne": "export type ITSRequireAtLeastOne<T, Keys extends keyof T = k",
+    "ITSRequireOnlyOne": "export type ITSRequireOnlyOne<T, Keys extends keyof T = keyo",
+    "ITSRecordWithKeysFrom": "export type ITSRecordWithKeysFrom<T extends object, V = unkn"
+  },
+  "helper/array/readonly.ts": {
+    "ITSToReadonlyArray": "export type ITSToReadonlyArray<T extends ITSArrayListMaybeRe",
+    "ITSToWriteableArray": "export type ITSToWriteableArray<T extends ITSArrayListMaybeR"
+  },
+  "helper/keyof/key.ts": {
+    "ITSKeyOf": "export type ITSKeyOf<T> = keyof T;",
+    "ITSKeyOfUnion": "export type ITSKeyOfUnion<T> =",
+    "ITSKeyofSame": "export type ITSKeyofSame<T, U> = Extract<keyof T, keyof U>;",
+    "ITSKeyofDiff": "export type ITSKeyofDiff<T, U> = Exclude<keyof T, ITSKeyofSa",
+    "ITSKeyofBothSame": "export type ITSKeyofBothSame<T, U> = ITSKeyofSame<T, U>;",
+    "ITSKeyofBothDiff": "export type ITSKeyofBothDiff<T, U> = ITSKeyofDiff<T, U> | IT"
+  },
+  "helper/nullable/nullable.ts": {
+    "ITSNullable": "export type ITSNullable<T> = T | null | undefined;",
+    "ITSNullish": "export type ITSNullish<T> = T | null;",
+    "ITSOptinal": "export type ITSOptinal<T> = T | undefined;",
+    "ITSUnpackedNullable": "export type ITSUnpackedNullable<T> = T extends null | undefi",
+    "ITSExtractNullable": "export type ITSExtractNullable<T> = Extract<T, null | undefi"
+  },
+  "helper/record/enum.ts": {
+    "ITSExcludeEnumValue": "export type ITSExcludeEnumValue<Enum extends ITSEnumLike, U ",
+    "ITSExtractEnumValue": "export type ITSExtractEnumValue<Enum extends ITSEnumLike, U ",
+    "ITSNumberEnumToNumber": "export type ITSNumberEnumToNumber<T extends number> = ITSStr",
+    "ITSNumberEnumAndNumber": "export type ITSNumberEnumAndNumber<T extends number> = Extra"
+  },
+  "helper/record/member.ts": {
+    "ITSMemberMethods": "export type ITSMemberMethods<T> = ITSPickByType<T, Function,",
+    "ITSKeyofMemberMethods": "export type ITSKeyofMemberMethods<T> = ITSExtractKeyof<ITSMe",
+    "ITSMemberMethodsV12": "export type ITSMemberMethodsV12<"
+  },
+  "helper/record/merge-refine.ts": {
+    "ITSRefineOverrideLooseTypeWithSameKeyOnly": "export type ITSRefineOverrideLooseTypeWithSameKeyOnly<T1 ext",
+    "ITSRefineOverrideLooseTypeWithAllKey": "export type ITSRefineOverrideLooseTypeWithAllKey<T1 extends ",
+    "ITSRefineOverrideNarrowTypeWithSameKeyOnly": "export type ITSRefineOverrideNarrowTypeWithSameKeyOnly<T1 ex",
+    "ITSRefineOverrideNarrowTypeWithAllKey": "export type ITSRefineOverrideNarrowTypeWithAllKey<T1 extends",
+    "ITSRefineOverrideTypeWithSameKeyOnly": "export type ITSRefineOverrideTypeWithSameKeyOnly<T1 extends ",
+    "ITSRefineOverrideTypeWithAllKey": "export type ITSRefineOverrideTypeWithAllKey<T1 extends (keyo"
+  },
+  "helper/record/omit-index.ts": {
+    "ITSOmitIndexSignatures": "export type ITSOmitIndexSignatures<T extends Record<any, any",
+    "ITSKnownKeys": "export type ITSKnownKeys<T extends Record<any, any>> = keyof",
+    "ITSKnownKeys2": "export type ITSKnownKeys2<T> = {"
+  },
+  "helper/record/partial.ts": {
+    "ITSKeyIsPartialOfRecord": "export type ITSKeyIsPartialOfRecord<T, K extends keyof T> = "
+  },
+  "helper/record/pick-one.ts": {
+    "ITSPickOne": "export type ITSPickOne<T, Keys extends keyof T = keyof T> = "
+  },
+  "helper/record/pick-type.ts": {
+    "ITSKeyofByExtractType": "export type ITSKeyofByExtractType<T extends Record<keyof any",
+    "ITSKeyofByExcludeType": "export type ITSKeyofByExcludeType<T extends Record<keyof any",
+    "ITSPickByType": "export type ITSPickByType<T extends Record<keyof any, any>, ",
+    "ITSOmitByType": "export type ITSOmitByType<T extends Record<keyof any, any>, ",
+    "ITSRecordExcludeToKey": "export type ITSRecordExcludeToKey<Base, Type> = {",
+    "ITSRecordExtractToKey": "export type ITSRecordExtractToKey<Base, Type> = {",
+    "ITSKeyOfRecordExcludeToKey": "export type ITSKeyOfRecordExcludeToKey<Base, Type> = ITSValu",
+    "ITSKeyOfRecordExtractToKey": "export type ITSKeyOfRecordExtractToKey<Base, Type> = ITSValu",
+    "ITSPickRecordType": "export type ITSPickRecordType<Base, Type> = Pick<Base, ITSKe",
+    "ITSOmitRecordType": "export type ITSOmitRecordType<Base, Type> = Pick<Base, ITSKe",
+    "ITSExtractRecord": "export type ITSExtractRecord<M, T, K extends keyof M = keyof",
+    "ITSExtractRecordNoNull": "export type ITSExtractRecordNoNull<M, T, K extends keyof M =",
+    "ITSExcludeRecord": "export type ITSExcludeRecord<M, T, K extends keyof M = keyof",
+    "ITSExcludeRecordNoNull": "export type ITSExcludeRecordNoNull<M, T, K extends keyof M =",
+    "ITSExtractKeyofRecord": "export type ITSExtractKeyofRecord<M, T, K extends keyof M = ",
+    "ITSExcludeKeyofRecord": "export type ITSExcludeKeyofRecord<M, T, K extends keyof M = "
+  },
+  "helper/string/infer.ts": {
+    "ITSStringInferToType": "export type ITSStringInferToType<Str extends string, Type ex",
+    "ITSStringInferToNumber": "export type ITSStringInferToNumber<Str extends string, R = n",
+    "ITSStringInferToBoolean": "export type ITSStringInferToBoolean<Str extends string, R = ",
+    "ITSStringInferToNull": "export type ITSStringInferToNull<Str extends string, R = nev",
+    "ITSStringInferToUndefined": "export type ITSStringInferToUndefined<Str extends string, R "
+  },
+  "helper/string/literal-string.ts": {
+    "ITSPascalCase": "export type ITSPascalCase<S extends string> = string extends",
+    "ITSCamelCase": "export type ITSCamelCase<S extends string> = string extends "
+  },
+  "helper/string/operations.ts": {
+    "ITSCapitalize": "export type ITSCapitalize<S extends string> = S extends `${i",
+    "ITSUncapitalize": "export type ITSUncapitalize<S extends string> = S extends `$",
+    "ITSToUpperCase": "export type ITSToUpperCase<S extends string> = Uppercase<S>;",
+    "ITSToLowerCase": "export type ITSToLowerCase<S extends string> = Lowercase<S>;",
+    "ITSReplace": "export type ITSReplace<S extends string, Search extends stri",
+    "ITSIncludes": "export type ITSIncludes<S extends string, Search extends str",
+    "ITSStartsWith": "export type ITSStartsWith<S extends string, Prefix extends s",
+    "ITSEndsWith": "export type ITSEndsWith<S extends string, Suffix extends str"
+  },
+  "helper/string/string-composition.ts": {
+    "ITSStringLiteralPrefixed": "export type ITSStringLiteralPrefixed<",
+    "ITSStringLiteralSuffixed": "export type ITSStringLiteralSuffixed<",
+    "ITSStringLiteralPrefixedRecord": "export type ITSStringLiteralPrefixedRecord<",
+    "ITSStringLiteralSuffixedRecord": "export type ITSStringLiteralSuffixedRecord<",
+    "ITSRecordMap": "export type ITSRecordMap<"
+  },
+  "logic/record/empty.ts": {
+    "ITSLogic_IsEmptyRecord": "export type ITSLogic_IsEmptyRecord<T, Y = true, N = false> =",
+    "ITSLogic_IsEmptyRecord_Whole": "export type ITSLogic_IsEmptyRecord_Whole<T, Y = true, N = fa",
+    "ITSLogic_IsEmptyRecord_UnionAll": "export type ITSLogic_IsEmptyRecord_UnionAll<T, Y = true, N =",
+    "ITSLogic_IsEmptyObject_Whole": "export type ITSLogic_IsEmptyObject_Whole<T, Y = true, N = fa",
+    "ITSLogic_IsEmptyObject": "export type ITSLogic_IsEmptyObject<T, Y = true, N = false> =",
+    "ITSLogic_IsEmptyObject_UnionAll": "export type ITSLogic_IsEmptyObject_UnionAll<T, Y = true, N =",
+    "ITSLogic_IsEmptyObjectAndRecord_UnionAll": "export type ITSLogic_IsEmptyObjectAndRecord_UnionAll<T, Y = "
+  },
+  "logic/string/string-literal.ts": {
+    "ITSLogic_IsUnion": "export type ITSLogic_IsUnion<T, Y = true, N = false, U = T> ",
+    "ITSLogic_IsSingleStringLiteral": "export type ITSLogic_IsSingleStringLiteral<",
+    "ITSLogic_IsStringLiteral": "export type ITSLogic_IsStringLiteral<T, Y = true, N = false>"
+  },
+  "logic/union/index.ts": {
+    "ITSLogicIsUnion": "export type ITSLogicIsUnion<T, Y = true, N = false> = [T] ex",
+    "ITSLogicIsSingleNonUnion01": "export type ITSLogicIsSingleNonUnion01<"
+  },
+  "type/record/empty.ts": {
+    "ITSEmptyRecordByKeys": "export type ITSEmptyRecordByKeys<K extends PropertyKey> = Re",
+    "ITSEmptyRecord": "export type ITSEmptyRecord = ITSEmptyRecordByKeys<PropertyKe"
+  },
+  "type/record/enum.ts": {
+    "ITSEnumLike": "export type ITSEnumLike<K extends string = string, V extends",
+    "ITSStringEnumLike": "export type ITSStringEnumLike<K extends string = string, V e",
+    "ITSNumberEnumLike": "export type ITSNumberEnumLike<K extends string = string, V e",
+    "ITSStringEnumLikeReverse": "export type ITSStringEnumLikeReverse<K extends string = stri",
+    "ITSNumberEnumLikeReverse": "export type ITSNumberEnumLikeReverse<K extends string = stri",
+    "ITSEnumLikeReverseExcludeNumber": "export type ITSEnumLikeReverseExcludeNumber = ITSReadonlyRec"
+  },
+  "type/record/partial.ts": {
+    "ITSPartialRecord": "export type ITSPartialRecord<K extends keyof any, T> = {",
+    "ITSRequireRecord": "export type ITSRequireRecord<K extends keyof any, T> = {"
+  },
+  "type/record/readonly.ts": {
+    "ITSReadonlyRecord": "export type ITSReadonlyRecord<K extends keyof any, T> = {",
+    "ITSWriteableRecord": "export type ITSWriteableRecord<K extends keyof any, T> = {"
+  },
+  "type/record/union.ts": {
+    "ITSPartialPickUnion": "export type ITSPartialPickUnion<",
+    "ITSRequiredPickUnion": "export type ITSRequiredPickUnion<",
+    "ITSPartialPickUnionFlat": "export type ITSPartialPickUnionFlat<",
+    "ITSRequiredPickUnionFlat": "export type ITSRequiredPickUnionFlat<",
+    "ITSRequiredWithUnion": "export type ITSRequiredWithUnion<",
+    "ITSPartialWithUnion": "export type ITSPartialWithUnion<",
+    "ITSUnionFlat": "export type ITSUnionFlat<T> = {",
+    "ITSIsRequiredInUnion": "export type ITSIsRequiredInUnion<",
+    "ITSKeyOfUnionRequired": "export type ITSKeyOfUnionRequired<T> = {",
+    "ITSKeyOfUnionOptional": "export type ITSKeyOfUnionOptional<T> =",
+    "ITSPartialWithUnionFlat": "export type ITSPartialWithUnionFlat<",
+    "ITSRequiredWithUnionFlat": "export type ITSRequiredWithUnionFlat<",
+    "ITSUnionToOptional": "export type ITSUnionToOptional<T> = [T] extends [infer U]",
+    "ITSAnyOfUnion": "export type ITSAnyOfUnion<T> = ITSUnionToOptional<T> & T;"
+  },
+  "type/tuple/empty.ts": {
+    "ITSEmptyTuple": "export type ITSEmptyTuple = ITSArrayListMaybeReadonly<never>"
+  }
+}

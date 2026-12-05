@@ -1,0 +1,5 @@
+{
+  "type": {
+    "ITSPickOne": "export type ITSPickOne<T, Keys extends keyof T = keyof T> = "
+  }
+}

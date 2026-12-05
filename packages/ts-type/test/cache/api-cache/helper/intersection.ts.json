@@ -1,0 +1,5 @@
+{
+  "type": {
+    "ITSUnionToIntersection": "export type ITSUnionToIntersection<U> ="
+  }
+}

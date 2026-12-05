@@ -1,0 +1,13 @@
+{
+  "type": {
+    "ITSExclude2": "export type ITSExclude2<T, U, R = T> = T extends U ? never :",
+    "ITSExtract2": "export type ITSExtract2<T, U, R = T> = T extends U ? R : nev",
+    "ITSExtractKeyof": "export type ITSExtractKeyof<T, U> = Extract<keyof T, U>;",
+    "ITSExtractArrayLike": "export type ITSExtractArrayLike<A, K extends Extract<keyof A",
+    "ITSKeyofArrayLike": "export type ITSKeyofArrayLike<A> = keyof ITSExtractArrayLike",
+    "ITSExcludeFilterKeysString": "export type ITSExcludeFilterKeysString<T, ExcludeKeys extend",
+    "ITSExcludeFilterKeysPropertyKey": "export type ITSExcludeFilterKeysPropertyKey<T, ExcludeKeys e",
+    "ITSExcludeFilterKeys": "export type ITSExcludeFilterKeys<T, ExcludeKeys extends Prop",
+    "ITSExtractKeysV13": "export type ITSExtractKeysV13<T, IncludeKeys extends Propert"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": {
+    "ITSOverwriteReturnType": "export type ITSOverwriteReturnType<T extends (...args: any[]",
+    "ITSWrapFunctionPromiseLike": "export type ITSWrapFunctionPromiseLike<T extends (...args: a",
+    "ITSWrapFunctionPromise": "export type ITSWrapFunctionPromise<T extends (...args: any[]",
+    "ITSExtendsOf": "export type ITSExtendsOf<T, U> = Extract<T, U>;",
+    "ITSKeyOfArray": "export type ITSKeyOfArray<T extends ITSArrayListMaybeReadonl"
+  }
+}

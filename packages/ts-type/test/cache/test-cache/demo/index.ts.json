@@ -1,0 +1,5 @@
+{
+  "type": {
+    "A2": "export type A2 = ITSOverwrite<A1, {"
+  }
+}

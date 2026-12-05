@@ -1,0 +1,9 @@
+{
+  "type": {
+    "ITSStringInferToType": "export type ITSStringInferToType<Str extends string, Type ex",
+    "ITSStringInferToNumber": "export type ITSStringInferToNumber<Str extends string, R = n",
+    "ITSStringInferToBoolean": "export type ITSStringInferToBoolean<Str extends string, R = ",
+    "ITSStringInferToNull": "export type ITSStringInferToNull<Str extends string, R = nev",
+    "ITSStringInferToUndefined": "export type ITSStringInferToUndefined<Str extends string, R "
+  }
+}

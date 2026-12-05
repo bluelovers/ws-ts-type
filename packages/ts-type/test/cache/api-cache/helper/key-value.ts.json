@@ -1,0 +1,11 @@
+{
+  "type": {
+    "ITSValueOf": "export type ITSValueOf<T extends Record<any, any>> = T[keyof",
+    "ITSValueOfUnion": "export type ITSValueOfUnion<",
+    "ITSPickValueOf": "export type ITSPickValueOf<T, K extends keyof T> = ITSValueO",
+    "ITSValueOfIterator": "export type ITSValueOfIterator<T extends ITSIteratorLazy<any",
+    "ITSValueOfMap": "export type ITSValueOfMap<T extends ITSMapLike<any, any>> =",
+    "ITSValueOfArray": "export type ITSValueOfArray<T extends ITSArrayListMaybeReado",
+    "ITSValueOfArrayLike": "export type ITSValueOfArrayLike<T extends ITSArrayListMaybeR"
+  }
+}

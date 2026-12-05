@@ -1,0 +1,12 @@
+{
+  "type": {
+    "ITSCapitalize": "export type ITSCapitalize<S extends string> = S extends `${i",
+    "ITSUncapitalize": "export type ITSUncapitalize<S extends string> = S extends `$",
+    "ITSToUpperCase": "export type ITSToUpperCase<S extends string> = Uppercase<S>;",
+    "ITSToLowerCase": "export type ITSToLowerCase<S extends string> = Lowercase<S>;",
+    "ITSReplace": "export type ITSReplace<S extends string, Search extends stri",
+    "ITSIncludes": "export type ITSIncludes<S extends string, Search extends str",
+    "ITSStartsWith": "export type ITSStartsWith<S extends string, Prefix extends s",
+    "ITSEndsWith": "export type ITSEndsWith<S extends string, Suffix extends str"
+  }
+}

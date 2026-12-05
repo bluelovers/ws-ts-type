@@ -1,0 +1,9 @@
+{
+  "type": {
+    "IPreserveString": "export type IPreserveString<T extends string = string> = T |",
+    "IPreserveString2": "export type IPreserveString2 = string & {};",
+    "IPreserveNumber": "export type IPreserveNumber<T extends number = number> = T |",
+    "IPreserveNumber2": "export type IPreserveNumber2 = number & {};",
+    "IPreserveLiteral": "export type IPreserveLiteral<T> = T & {};"
+  }
+}

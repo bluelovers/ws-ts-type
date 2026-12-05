@@ -1,0 +1,18 @@
+{
+  "type": {
+    "ITSPartialPickUnion": "export type ITSPartialPickUnion<",
+    "ITSRequiredPickUnion": "export type ITSRequiredPickUnion<",
+    "ITSPartialPickUnionFlat": "export type ITSPartialPickUnionFlat<",
+    "ITSRequiredPickUnionFlat": "export type ITSRequiredPickUnionFlat<",
+    "ITSRequiredWithUnion": "export type ITSRequiredWithUnion<",
+    "ITSPartialWithUnion": "export type ITSPartialWithUnion<",
+    "ITSUnionFlat": "export type ITSUnionFlat<T> = {",
+    "ITSIsRequiredInUnion": "export type ITSIsRequiredInUnion<",
+    "ITSKeyOfUnionRequired": "export type ITSKeyOfUnionRequired<T> = {",
+    "ITSKeyOfUnionOptional": "export type ITSKeyOfUnionOptional<T> =",
+    "ITSPartialWithUnionFlat": "export type ITSPartialWithUnionFlat<",
+    "ITSRequiredWithUnionFlat": "export type ITSRequiredWithUnionFlat<",
+    "ITSUnionToOptional": "export type ITSUnionToOptional<T> = [T] extends [infer U]",
+    "ITSAnyOfUnion": "export type ITSAnyOfUnion<T> = ITSUnionToOptional<T> & T;"
+  }
+}

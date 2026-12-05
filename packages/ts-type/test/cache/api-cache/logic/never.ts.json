@@ -1,0 +1,5 @@
+{
+  "type": {
+    "ITSLogicIsNever": "export type ITSLogicIsNever<T, Y = true, N = false> = [T] ex"
+  }
+}

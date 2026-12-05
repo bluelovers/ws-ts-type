@@ -1,0 +1,6 @@
+{
+  "type": {
+    "ITSDeferred": "export type ITSDeferred<T> = {",
+    "ITSPromiseSettledResult": "export type ITSPromiseSettledResult<T, E = any> = ITSPromise"
+  }
+}

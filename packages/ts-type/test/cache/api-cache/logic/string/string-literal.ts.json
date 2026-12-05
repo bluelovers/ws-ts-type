@@ -1,0 +1,7 @@
+{
+  "type": {
+    "ITSLogic_IsUnion": "export type ITSLogic_IsUnion<T, Y = true, N = false, U = T> ",
+    "ITSLogic_IsSingleStringLiteral": "export type ITSLogic_IsSingleStringLiteral<",
+    "ITSLogic_IsStringLiteral": "export type ITSLogic_IsStringLiteral<T, Y = true, N = false>"
+  }
+}

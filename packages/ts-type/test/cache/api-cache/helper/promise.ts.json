@@ -1,0 +1,6 @@
+{
+  "type": {
+    "ITSAwaitedLazy": "export type ITSAwaitedLazy<T> = T extends PromiseLike<infer ",
+    "ITSAwaitedReturnType": "export type ITSAwaitedReturnType<T extends ITSAnyFunction> ="
+  }
+}

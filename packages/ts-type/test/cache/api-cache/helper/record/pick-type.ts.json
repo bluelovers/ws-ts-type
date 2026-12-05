@@ -1,0 +1,20 @@
+{
+  "type": {
+    "ITSKeyofByExtractType": "export type ITSKeyofByExtractType<T extends Record<keyof any",
+    "ITSKeyofByExcludeType": "export type ITSKeyofByExcludeType<T extends Record<keyof any",
+    "ITSPickByType": "export type ITSPickByType<T extends Record<keyof any, any>, ",
+    "ITSOmitByType": "export type ITSOmitByType<T extends Record<keyof any, any>, ",
+    "ITSRecordExcludeToKey": "export type ITSRecordExcludeToKey<Base, Type> = {",
+    "ITSRecordExtractToKey": "export type ITSRecordExtractToKey<Base, Type> = {",
+    "ITSKeyOfRecordExcludeToKey": "export type ITSKeyOfRecordExcludeToKey<Base, Type> = ITSValu",
+    "ITSKeyOfRecordExtractToKey": "export type ITSKeyOfRecordExtractToKey<Base, Type> = ITSValu",
+    "ITSPickRecordType": "export type ITSPickRecordType<Base, Type> = Pick<Base, ITSKe",
+    "ITSOmitRecordType": "export type ITSOmitRecordType<Base, Type> = Pick<Base, ITSKe",
+    "ITSExtractRecord": "export type ITSExtractRecord<M, T, K extends keyof M = keyof",
+    "ITSExtractRecordNoNull": "export type ITSExtractRecordNoNull<M, T, K extends keyof M =",
+    "ITSExcludeRecord": "export type ITSExcludeRecord<M, T, K extends keyof M = keyof",
+    "ITSExcludeRecordNoNull": "export type ITSExcludeRecordNoNull<M, T, K extends keyof M =",
+    "ITSExtractKeyofRecord": "export type ITSExtractKeyofRecord<M, T, K extends keyof M = ",
+    "ITSExcludeKeyofRecord": "export type ITSExcludeKeyofRecord<M, T, K extends keyof M = "
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": {
+    "ITSRefineOverrideLooseTypeWithSameKeyOnly": "export type ITSRefineOverrideLooseTypeWithSameKeyOnly<T1 ext",
+    "ITSRefineOverrideLooseTypeWithAllKey": "export type ITSRefineOverrideLooseTypeWithAllKey<T1 extends ",
+    "ITSRefineOverrideNarrowTypeWithSameKeyOnly": "export type ITSRefineOverrideNarrowTypeWithSameKeyOnly<T1 ex",
+    "ITSRefineOverrideNarrowTypeWithAllKey": "export type ITSRefineOverrideNarrowTypeWithAllKey<T1 extends",
+    "ITSRefineOverrideTypeWithSameKeyOnly": "export type ITSRefineOverrideTypeWithSameKeyOnly<T1 extends ",
+    "ITSRefineOverrideTypeWithAllKey": "export type ITSRefineOverrideTypeWithAllKey<T1 extends (keyo"
+  }
+}

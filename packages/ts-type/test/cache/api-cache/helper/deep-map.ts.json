@@ -1,0 +1,6 @@
+{
+  "type": {
+    "ITSDeepPartial": "export type ITSDeepPartial<T> = T extends object",
+    "ITSDeepRequired": "export type ITSDeepRequired<T> = T extends object"
+  }
+}

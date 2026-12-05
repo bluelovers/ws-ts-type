@@ -1,0 +1,14 @@
+{
+  "type": {
+    "ITSParameters": "export type ITSParameters<T extends (...args: any[]) => any>",
+    "ITSConstructorParameters": "export type ITSConstructorParameters<T extends new (...args:",
+    "ITSPartial": "export type ITSPartial<T> = Partial<T>",
+    "ITSPick": "export type ITSPick<T, K extends keyof T = keyof T> = Pick<T",
+    "ITSInstanceType": "export type ITSInstanceType<T extends new (...args: any[]) =",
+    "ITSClassDecorator": "export type ITSClassDecorator = <TFunction extends Function>",
+    "ITSPropertyDecorator": "export type ITSPropertyDecorator = (target: object, property",
+    "ITSMethodDecorator": "export type ITSMethodDecorator = <T>(target: object,",
+    "ITSParameterDecorator": "export type ITSParameterDecorator = (target: object, propert",
+    "ITSNonNullable": "export type ITSNonNullable<T> = NonNullable<T>;"
+  }
+}

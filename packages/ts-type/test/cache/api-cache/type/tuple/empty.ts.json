@@ -1,0 +1,5 @@
+{
+  "type": {
+    "ITSEmptyTuple": "export type ITSEmptyTuple = ITSArrayListMaybeReadonly<never>"
+  }
+}

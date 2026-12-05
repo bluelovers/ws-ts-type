@@ -1,0 +1,10 @@
+{
+  "type": {
+    "ITSTemplateLiteralAllowedType": "export type ITSTemplateLiteralAllowedType = string | number ",
+    "ITSToStringLiteralAllowedType": "export type ITSToStringLiteralAllowedType = ITSTemplateLiter",
+    "ITSToStringLiteral": "export type ITSToStringLiteral<T extends ITSToStringLiteralA",
+    "ITSTypeAndStringLiteral": "export type ITSTypeAndStringLiteral<T extends ITSToStringLit",
+    "ITSAndStringLiteral": "export type ITSAndStringLiteral<T extends ITSToStringLiteral",
+    "ITSAndTypeAndStringLiteral": "export type ITSAndTypeAndStringLiteral<T extends ITSToString"
+  }
+}

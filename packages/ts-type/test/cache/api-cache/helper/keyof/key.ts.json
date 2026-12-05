@@ -1,0 +1,10 @@
+{
+  "type": {
+    "ITSKeyOf": "export type ITSKeyOf<T> = keyof T;",
+    "ITSKeyOfUnion": "export type ITSKeyOfUnion<T> =",
+    "ITSKeyofSame": "export type ITSKeyofSame<T, U> = Extract<keyof T, keyof U>;",
+    "ITSKeyofDiff": "export type ITSKeyofDiff<T, U> = Exclude<keyof T, ITSKeyofSa",
+    "ITSKeyofBothSame": "export type ITSKeyofBothSame<T, U> = ITSKeyofSame<T, U>;",
+    "ITSKeyofBothDiff": "export type ITSKeyofBothDiff<T, U> = ITSKeyofDiff<T, U> | IT"
+  }
+}

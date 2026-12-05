@@ -1,0 +1,47 @@
+{
+  "demo/collection.ts": {},
+  "demo/diff.ts": {
+    "Origin": "export type Origin = {",
+    "Result": "export type Result = Omit<Origin, '_c' | '_d'>",
+    "Result2": "export type Result2 = ITSPickNot<Origin, '_c' | '_d'>",
+    "OriginOnlyHasPrefix": "export type OriginOnlyHasPrefix = {",
+    "Result3": "export type Result3 = Omit<Origin, keyof OriginOnlyHasPrefix"
+  },
+  "demo/filter_class.ts": {},
+  "demo/index.ts": {
+    "A2": "export type A2 = ITSOverwrite<A1, {"
+  },
+  "demo/infer.ts": {},
+  "demo/pick.ts": {},
+  "demo/promise.ts": {
+    "Example": "export type Example = Promise<boolean>;",
+    "ValueTypeOfExample": "export type ValueTypeOfExample = ITSUnpacked<Example>;",
+    "ValueTypeOfExample2": "export type ValueTypeOfExample2 = ITSUnpackedPromiseLike<Exa"
+  },
+  "demo/require.ts": {},
+  "demo/same.ts": {},
+  "demo/this.ts": {},
+  "demo/tuple/value.ts": {},
+  "spec/helper/intersection.ts": {},
+  "spec/helper/overwrite.test-d.ts": {},
+  "spec/helper/promise.test-d.ts": {},
+  "spec/helper/tuple.ts": {},
+  "spec/logic/any.test-d.ts": {},
+  "spec/logic/empty.test-d.ts": {},
+  "spec/logic/union.test-d.ts": {},
+  "spec/record/empty-test-d.ts": {},
+  "spec/record/enum.test-d.ts": {},
+  "spec/record/merge.ts": {},
+  "spec/record/pick-one.test-d.ts": {},
+  "retired/outcompeted/logic/any-unknown.ts": {
+    "ITSLogic_IsUnknown001": "export type ITSLogic_IsUnknown001<T, Y = true, N = false> = ",
+    "ITSLogic_IsStrictlyUnknown": "export type ITSLogic_IsStrictlyUnknown<T, Y = true, N = fals"
+  },
+  "spec/helper/array/readonly.ts": {},
+  "spec/helper/record/merge-refine.test-d.ts": {},
+  "spec/helper/record/omit-index.ts": {},
+  "spec/helper/record/partial.ts": {},
+  "spec/helper/record/readonly-keys.ts": {},
+  "spec/helper/record/unino.ts": {},
+  "spec/helper/string/infer.test-d.ts": {}
+}

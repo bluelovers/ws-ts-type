@@ -1,0 +1,13 @@
+{
+  "type": {
+    "ITSReadonlyPartial": "export type ITSReadonlyPartial<T> = {",
+    "ITSWriteable": "export type ITSWriteable<T> = ITSWriteablePick<T, keyof T>;",
+    "ITSWriteablePick": "export type ITSWriteablePick<T, K extends keyof T = keyof T>",
+    "ITSReadonlyPick": "export type ITSReadonlyPick<T, K extends keyof T = keyof T> ",
+    "ITSWriteableWith": "export type ITSWriteableWith<T, K extends keyof T = keyof T>",
+    "ITSReadonlyWith": "export type ITSReadonlyWith<T, K extends keyof T = keyof T> ",
+    "ITSReadonlyToWriteableArray": "export type ITSReadonlyToWriteableArray<T extends readonly a",
+    "ITSWriteableDeep": "export type ITSWriteableDeep<T, K extends keyof T = keyof T>",
+    "ITSReadonlyDeep": "export type ITSReadonlyDeep<T, K extends keyof T = keyof T> "
+  }
+}

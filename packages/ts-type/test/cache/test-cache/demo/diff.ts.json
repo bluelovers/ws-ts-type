@@ -1,0 +1,9 @@
+{
+  "type": {
+    "Origin": "export type Origin = {",
+    "Result": "export type Result = Omit<Origin, '_c' | '_d'>",
+    "Result2": "export type Result2 = ITSPickNot<Origin, '_c' | '_d'>",
+    "OriginOnlyHasPrefix": "export type OriginOnlyHasPrefix = {",
+    "Result3": "export type Result3 = Omit<Origin, keyof OriginOnlyHasPrefix"
+  }
+}

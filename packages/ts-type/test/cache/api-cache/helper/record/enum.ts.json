@@ -1,0 +1,8 @@
+{
+  "type": {
+    "ITSExcludeEnumValue": "export type ITSExcludeEnumValue<Enum extends ITSEnumLike, U ",
+    "ITSExtractEnumValue": "export type ITSExtractEnumValue<Enum extends ITSEnumLike, U ",
+    "ITSNumberEnumToNumber": "export type ITSNumberEnumToNumber<T extends number> = ITSStr",
+    "ITSNumberEnumAndNumber": "export type ITSNumberEnumAndNumber<T extends number> = Extra"
+  }
+}

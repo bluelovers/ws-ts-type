@@ -1,0 +1,6 @@
+{
+  "type": {
+    "ITSReadonlyRecord": "export type ITSReadonlyRecord<K extends keyof any, T> = {",
+    "ITSWriteableRecord": "export type ITSWriteableRecord<K extends keyof any, T> = {"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": {
+    "Example": "export type Example = Promise<boolean>;",
+    "ValueTypeOfExample": "export type ValueTypeOfExample = ITSUnpacked<Example>;",
+    "ValueTypeOfExample2": "export type ValueTypeOfExample2 = ITSUnpackedPromiseLike<Exa"
+  }
+}
