@@ -48,6 +48,25 @@ packages/ts-type
 | guard 版（`_UnionAll`） | 逐成員 + guard 收斂 | `false` | `false` |
 | 整體判定（`_Whole`） | 整體一次判斷 | `true` / `false`（以整體性質判定） | `true`（object 版因 null/undefined 檢查為 `false`） |
 
+### 快取結構 packages/ts-type/test/cache
+
+`packages/ts-type/test/cache` 為腳本產出的快取 (Cache)，結構如下：
+
+| 檔案 | 內容 |
+| --- | --- |
+| `api-file-list.json` | 掃描的 `lib/**/*.ts` 檔案清單 |
+| `api-file-type-map.json` | 以 lib 檔案分組的 `export type` 對照：`{ 檔案: { 類型名: 該行截斷 60 字元 } }` |
+| `api-duplicated-types.json` | 跨檔重複出現的 `export type`：`{ 類型名: [定義它的 lib 檔] }` |
+| `api-cache/` | 每個 lib 檔的快照 `{ type, references? }`（檔名 = lib 相對路徑 + `.json`），`references` 為引用的其他 lib 定義，依上一次建立的快取計算，可能有時間差 |
+| `test-file-list.json` | 掃描的 test 檔案清單（排除 `script/`、`lib-helper/`、`__root.ts`、`temp*.ts`） |
+| `test-file-type-map.json` | 以 test 檔案分組的 `export type` 對照 |
+| `test-duplicated-types.json` | test 內跨檔重複出現的 `export type` |
+| `test-cache/` | 每個 test 檔的快照 `{ type, references }`，`references` 為該檔引用的 lib 定義 `{ 類型名: [lib 檔] }` |
+| `test-lib-references.json` | `referencedByFile`（test 檔 → 引用的 lib 定義）與 `referencedByType`（lib 定義 → 引用它的 test 檔列表） |
+
+- **快速查找 API**：需要快速查找 lib 內的 API（`export type`）時，直接讀取 `packages/ts-type/test/cache/api-file-type-map.json`，無需自行掃描 `lib` 目錄。
+- `node --run build-api-cache` 可重建 api 快取；**除非有必要（如快取過期、新增型別後需同步），否則不要執行**，不得將其當作讀取快取前的必要操作。
+
 ## 注意事項
 
 - 既有註解與文件說明 不一定正確，請以實際邏輯為準

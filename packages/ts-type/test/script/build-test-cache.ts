@@ -4,7 +4,7 @@ import { join } from 'path';
 import { __ROOT, __TEST_CACHE, __TEST_ROOT } from '../__root';
 import { outputJSONSync } from '@bluelovers/fs-json';
 import { readFileSync } from 'fs';
-import { collectDuplicatedExportTypes, containsIdentifier, scanExportTypes } from '../lib-helper/scan-export-types';
+import { buildTypeFilesMap, collectDuplicatedExportTypes, findReferencedTypes, scanExportTypes } from '../lib-helper/scan-export-types';
 
 const API_CACHE_PATH = join(__TEST_CACHE, 'test-cache');
 
@@ -25,27 +25,7 @@ outputJSONSync(join(__TEST_CACHE, 'test-file-list.json'), files);
 
 const apiFileTypeMap: Record<string, Record<string, string>> = JSON.parse(readFileSync(join(__TEST_CACHE, 'api-file-type-map.json'), 'utf-8'));
 
-const libTypeFilesMap = new Map<string, string[]>();
-
-for (const [libFile, types] of Object.entries(apiFileTypeMap))
-{
-	for (const typeName of Object.keys(types))
-	{
-		const libFiles = libTypeFilesMap.get(typeName);
-
-		if (libFiles)
-		{
-			if (!libFiles.includes(libFile))
-			{
-				libFiles.push(libFile);
-			}
-		}
-		else
-		{
-			libTypeFilesMap.set(typeName, [libFile]);
-		}
-	}
-}
+const libTypeFilesMap = buildTypeFilesMap(apiFileTypeMap);
 
 const referencedByFile: Record<string, Record<string, string[]>> = {};
 const referencedByType: Record<string, string[]> = {};
@@ -56,17 +36,10 @@ const { seenMap, fileTypesMap } = scanExportTypes({
 	cachePath: API_CACHE_PATH,
 	collectFileExtra: ({ file, content }) =>
 	{
-		const referencedTypes: Record<string, string[]> = {};
+		const referencedTypes = findReferencedTypes(content, libTypeFilesMap);
 
-		for (const [typeName, libFiles] of libTypeFilesMap)
+		for (const typeName of Object.keys(referencedTypes))
 		{
-			if (!containsIdentifier(content, typeName))
-			{
-				continue;
-			}
-
-			referencedTypes[typeName] = libFiles;
-
 			const referencingFiles = referencedByType[typeName];
 
 			if (referencingFiles)

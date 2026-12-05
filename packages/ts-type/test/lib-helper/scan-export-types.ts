@@ -92,6 +92,61 @@ export function collectDuplicatedExportTypes(seenMap: Map<string, string[]>): Re
 	return duplicatedTypes;
 }
 
+export function buildTypeFilesMap(fileTypeMap: Record<string, Record<string, string>>): Map<string, string[]>
+{
+	const typeFilesMap = new Map<string, string[]>();
+
+	for (const [file, types] of Object.entries(fileTypeMap))
+	{
+		for (const typeName of Object.keys(types))
+		{
+			const typeFiles = typeFilesMap.get(typeName);
+
+			if (typeFiles)
+			{
+				if (!typeFiles.includes(file))
+				{
+					typeFiles.push(file);
+				}
+			}
+			else
+			{
+				typeFilesMap.set(typeName, [file]);
+			}
+		}
+	}
+
+	return typeFilesMap;
+}
+
+export function findReferencedTypes(
+	content: string,
+	typeFilesMap: Map<string, string[]>,
+	excludeFile?: string,
+): Record<string, string[]>
+{
+	const referencedTypes: Record<string, string[]> = {};
+
+	for (const [typeName, typeFiles] of typeFilesMap)
+	{
+		if (!containsIdentifier(content, typeName))
+		{
+			continue;
+		}
+
+		const definitionFiles = excludeFile ? typeFiles.filter(file => file !== excludeFile) : typeFiles;
+
+		if (definitionFiles.length === 0)
+		{
+			continue;
+		}
+
+		referencedTypes[typeName] = definitionFiles;
+	}
+
+	return referencedTypes;
+}
+
 export function containsIdentifier(content: string, identifier: string): boolean
 {
 	const escaped = identifier.replace(IDENTIFIER_ESCAPE_RE, '\\$&');
