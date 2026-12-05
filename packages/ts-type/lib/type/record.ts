@@ -218,6 +218,32 @@ export type ITSPickAndPartialOther<T, RK extends keyof T, PK extends Exclude<key
 	& ITSPartialPick<T, PK>;
 
 /**
+ * 保留指定鍵不變（維持原本的必選／可選／唯讀修飾符），其他鍵全部變為可選 (Optional) 且型別收斂為 V（預設 `never`），
+ * 因此僅能省略或指定 `undefined`
+ *
+ * 與 {@link ITSPickAndPartialOther} 的差異：其餘鍵保留原型別，此型別將其收斂為 V
+ *
+ * @see {@link ITSPickAndPartialOther} - 其他鍵變為可選但保留原型別
+ * @see {@link ITSNeverWith} - 相反：指定鍵變為可選的 V
+ *
+ * @example
+ * ```ts
+ * interface User { name: string; age: number; email: string; }
+ * type Result = ITSPickAndNeverOther<User, 'name'>;
+ * // { name: string; } & { age?: never; email?: never; }
+ * ```
+ *
+ * @example
+ * ```ts
+ * type Result2 = ITSPickAndNeverOther<User, 'name', void>;
+ * // { name: string; } & { age?: void; email?: void; }
+ * ```
+ */
+export type ITSPickAndNeverOther<T, K extends keyof T, V = never, PK extends Exclude<keyof T, K> = Exclude<keyof T, K>> =
+	Pick<T, K>
+	& Partial<Record<PK, V>>;
+
+/**
  * Makes the specified properties required while preserving all other properties.
  *
  * If `K` is `never`, `T` is returned unchanged.
@@ -234,6 +260,28 @@ export type ITSRequiredWith<T, K extends keyof T> = ITSLogicIsNever<K> extends t
 export type ITSPartialWith<T, K extends keyof T> = ITSLogicIsNever<K> extends true
 	? T
 	: Omit<T, K> & ITSPartialPick<T, K>;
+
+/**
+ * 將指定鍵變為可選 (Optional) 且型別收斂為 V（預設 `never`），其他鍵保留原樣，
+ * 因此該鍵僅能省略或指定 `undefined`
+ *
+ * 與 ITSPartialWith 的差異：其指定鍵收斂為 V，而非保留原型別
+ *
+ * @see {@link ITSPartialWith} - 指定鍵變為可選但保留原型別
+ * @see {@link ITSPickAndNeverOther} - 相反：其他鍵變為可選的 V
+ *
+ * @example
+ * interface User { name: string; age: number; email: string; }
+ * type Result = ITSNeverWith<User, 'age'>;
+ * // { name: string; email: string; } & { age?: never; }
+ *
+ * @example
+ * type Result2 = ITSNeverWith<User, 'age', void>;
+ * // { name: string; email: string; } & { age?: void; }
+ */
+export type ITSNeverWith<T, PK extends keyof T, V = never> = ITSLogicIsNever<PK> extends true
+	? T
+	: Omit<T, PK> & Partial<Record<PK, V>>;
 
 /**
  * 確保物件至少具有指定的鍵集合中的一個
