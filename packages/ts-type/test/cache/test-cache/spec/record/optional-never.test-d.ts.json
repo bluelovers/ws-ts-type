@@ -1,0 +1,11 @@
+{
+  "type": {},
+  "references": {
+    "ITSPickAndNeverOther": [
+      "type/record.ts"
+    ],
+    "ITSNeverWith": [
+      "type/record.ts"
+    ]
+  }
+}
