@@ -3,5 +3,25 @@
     "ITSMemberMethods": "export type ITSMemberMethods<T> = ITSPickByType<T, Function,",
     "ITSKeyofMemberMethods": "export type ITSKeyofMemberMethods<T> = ITSExtractKeyof<ITSMe",
     "ITSMemberMethodsV12": "export type ITSMemberMethodsV12<"
+  },
+  "references": {
+    "ITSExtractKeyof": [
+      "helper/filter.ts"
+    ],
+    "ITSExcludeFilterKeys": [
+      "helper/filter.ts"
+    ],
+    "ITSExtractKeysV13": [
+      "helper/filter.ts"
+    ],
+    "ITSPropertyKey": [
+      "type/base.ts"
+    ],
+    "ITSPickByType": [
+      "helper/record/pick-type.ts"
+    ],
+    "ITSExtractRecord": [
+      "helper/record/pick-type.ts"
+    ]
   }
 }

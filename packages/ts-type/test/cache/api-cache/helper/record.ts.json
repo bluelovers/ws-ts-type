@@ -4,5 +4,10 @@
     "ITSKeyOfRecordExcludeReadonly": "export type ITSKeyOfRecordExcludeReadonly<T> = Exclude<keyof",
     "ITSKeyIsReadonlyOfRecord": "export type ITSKeyIsReadonlyOfRecord<T, K extends ITSKeyOfRe",
     "ITSKeyIsNotReadonlyOfRecord": "export type ITSKeyIsNotReadonlyOfRecord<T, K extends ITSKeyO"
+  },
+  "references": {
+    "ITSKeyIsPartialOfRecord": [
+      "helper/record/partial.ts"
+    ]
   }
 }

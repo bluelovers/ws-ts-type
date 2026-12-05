@@ -7,5 +7,16 @@
     "ITSValueOfMap": "export type ITSValueOfMap<T extends ITSMapLike<any, any>> =",
     "ITSValueOfArray": "export type ITSValueOfArray<T extends ITSArrayListMaybeReado",
     "ITSValueOfArrayLike": "export type ITSValueOfArrayLike<T extends ITSArrayListMaybeR"
+  },
+  "references": {
+    "ITSIteratorLazy": [
+      "helper/typeof.ts"
+    ],
+    "ITSArrayListMaybeReadonly": [
+      "type/base.ts"
+    ],
+    "ITSKeyOfUnion": [
+      "helper/keyof/key.ts"
+    ]
   }
 }

@@ -16,5 +16,19 @@
     "ITSExcludeRecordNoNull": "export type ITSExcludeRecordNoNull<M, T, K extends keyof M =",
     "ITSExtractKeyofRecord": "export type ITSExtractKeyofRecord<M, T, K extends keyof M = ",
     "ITSExcludeKeyofRecord": "export type ITSExcludeKeyofRecord<M, T, K extends keyof M = "
+  },
+  "references": {
+    "ITSExclude2": [
+      "helper/filter.ts"
+    ],
+    "ITSExtract2": [
+      "helper/filter.ts"
+    ],
+    "ITSValueOf": [
+      "helper/key-value.ts"
+    ],
+    "ITSNullPrimitive": [
+      "type/base.ts"
+    ]
   }
 }

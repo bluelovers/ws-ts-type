@@ -4,5 +4,10 @@
     "ITSUnpackNumberString": "export type ITSUnpackNumberString<S extends string, R = neve",
     "ITSNumberValue": "export type ITSNumberValue = number | string;",
     "ITSNumberValue2": "export type ITSNumberValue2 = number | ITSNumberString;"
+  },
+  "references": {
+    "ITSToStringLiteral": [
+      "helper/string.ts"
+    ]
   }
 }

@@ -2,5 +2,6 @@
   "type": {
     "ITSTypeFunction": "export type ITSTypeFunction<T> = (...args: any[]) => T;",
     "ITSResolvable": "export type ITSResolvable<R> = R | PromiseLike<R>;"
-  }
+  },
+  "references": {}
 }

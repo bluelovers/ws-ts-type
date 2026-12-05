@@ -14,5 +14,25 @@
     "ITSRequiredWithUnionFlat": "export type ITSRequiredWithUnionFlat<",
     "ITSUnionToOptional": "export type ITSUnionToOptional<T> = [T] extends [infer U]",
     "ITSAnyOfUnion": "export type ITSAnyOfUnion<T> = ITSUnionToOptional<T> & T;"
+  },
+  "references": {
+    "ITSValueOfUnion": [
+      "helper/key-value.ts"
+    ],
+    "ITSRequiredPick": [
+      "type/record.ts"
+    ],
+    "ITSPartialPick": [
+      "type/record.ts"
+    ],
+    "ITSRequiredWith": [
+      "type/record.ts"
+    ],
+    "ITSPartialWith": [
+      "type/record.ts"
+    ],
+    "ITSKeyOfUnion": [
+      "helper/keyof/key.ts"
+    ]
   }
 }

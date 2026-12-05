@@ -6,5 +6,13 @@
     "ITSStringEnumLikeReverse": "export type ITSStringEnumLikeReverse<K extends string = stri",
     "ITSNumberEnumLikeReverse": "export type ITSNumberEnumLikeReverse<K extends string = stri",
     "ITSEnumLikeReverseExcludeNumber": "export type ITSEnumLikeReverseExcludeNumber = ITSReadonlyRec"
+  },
+  "references": {
+    "ITSTypeAndStringLiteral": [
+      "helper/string.ts"
+    ],
+    "ITSReadonlyRecord": [
+      "type/record/readonly.ts"
+    ]
   }
 }

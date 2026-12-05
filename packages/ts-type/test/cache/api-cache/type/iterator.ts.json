@@ -2,5 +2,6 @@
   "type": {
     "ITSIterator": "export type ITSIterator<T, TReturn = void, TNext = undefined",
     "ITSIteratorResult": "export type ITSIteratorResult<T, TReturn = void> = IteratorR"
-  }
+  },
+  "references": {}
 }

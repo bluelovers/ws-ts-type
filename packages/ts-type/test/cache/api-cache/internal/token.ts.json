@@ -2,5 +2,6 @@
   "type": {
     "I_TypeNever": "export type I_TypeNever<Msg = never> = { readonly [__neverPl",
     "I_TypeError": "export type I_TypeError<Msg = never> = { readonly [__errorPl"
-  }
+  },
+  "references": {}
 }

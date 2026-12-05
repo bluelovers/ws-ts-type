@@ -5,5 +5,13 @@
     "ITSWrapFunctionPromise": "export type ITSWrapFunctionPromise<T extends (...args: any[]",
     "ITSExtendsOf": "export type ITSExtendsOf<T, U> = Extract<T, U>;",
     "ITSKeyOfArray": "export type ITSKeyOfArray<T extends ITSArrayListMaybeReadonl"
+  },
+  "references": {
+    "ITSAwaitedReturnType": [
+      "helper/promise.ts"
+    ],
+    "ITSArrayListMaybeReadonly": [
+      "type/base.ts"
+    ]
   }
 }

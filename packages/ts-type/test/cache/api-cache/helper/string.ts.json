@@ -6,5 +6,6 @@
     "ITSTypeAndStringLiteral": "export type ITSTypeAndStringLiteral<T extends ITSToStringLit",
     "ITSAndStringLiteral": "export type ITSAndStringLiteral<T extends ITSToStringLiteral",
     "ITSAndTypeAndStringLiteral": "export type ITSAndTypeAndStringLiteral<T extends ITSToString"
-  }
+  },
+  "references": {}
 }

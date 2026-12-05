@@ -3,5 +3,6 @@
     "ITSHelperIf": "export type ITSHelperIf<C extends boolean, T, U> = C extends",
     "ITSHelperIfExtends": "export type ITSHelperIfExtends<T, U, IfTrue, IfFalse> = T ex",
     "ITSHelperIfEquals": "export type ITSHelperIfEquals<T, U, IfTrue, IfFalse> = T ext"
-  }
+  },
+  "references": {}
 }

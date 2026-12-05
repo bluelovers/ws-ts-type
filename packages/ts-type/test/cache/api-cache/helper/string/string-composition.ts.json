@@ -5,5 +5,13 @@
     "ITSStringLiteralPrefixedRecord": "export type ITSStringLiteralPrefixedRecord<",
     "ITSStringLiteralSuffixedRecord": "export type ITSStringLiteralSuffixedRecord<",
     "ITSRecordMap": "export type ITSRecordMap<"
+  },
+  "references": {
+    "ITSTemplateLiteralAllowedType": [
+      "helper/string.ts"
+    ],
+    "ITSToStringLiteral": [
+      "helper/string.ts"
+    ]
   }
 }

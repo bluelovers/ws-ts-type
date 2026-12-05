@@ -20,5 +20,31 @@
     "ITSRequireAtLeastOne": "export type ITSRequireAtLeastOne<T, Keys extends keyof T = k",
     "ITSRequireOnlyOne": "export type ITSRequireOnlyOne<T, Keys extends keyof T = keyo",
     "ITSRecordWithKeysFrom": "export type ITSRecordWithKeysFrom<T extends object, V = unkn"
+  },
+  "references": {
+    "ITSLogicIsNever": [
+      "logic/never.ts"
+    ],
+    "ITSKeyofSame": [
+      "helper/keyof/key.ts"
+    ],
+    "ITSKeyofDiff": [
+      "helper/keyof/key.ts"
+    ],
+    "ITSKeyofBothSame": [
+      "helper/keyof/key.ts"
+    ],
+    "ITSKeyofBothDiff": [
+      "helper/keyof/key.ts"
+    ],
+    "ITSPickOne": [
+      "helper/record/pick-one.ts"
+    ],
+    "ITSPartialRecord": [
+      "type/record/partial.ts"
+    ],
+    "ITSRequireRecord": [
+      "type/record/partial.ts"
+    ]
   }
 }

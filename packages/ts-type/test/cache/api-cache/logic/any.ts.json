@@ -5,5 +5,10 @@
     "ITSLogic_IsUnknown": "export type ITSLogic_IsUnknown<T, Y = true, N = false> = unk",
     "ITSLogic_IsAnyOrUnknown": "export type ITSLogic_IsAnyOrUnknown<T, Y = true, N = false> ",
     "ITSLogic_IsAnyOrUnknownOrNever": "export type ITSLogic_IsAnyOrUnknownOrNever<T, Y = true, N = "
+  },
+  "references": {
+    "ITSLogicIsNever": [
+      "logic/never.ts"
+    ]
   }
 }

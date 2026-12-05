@@ -2,5 +2,6 @@
   "type": {
     "ITSIteratorLazy": "export type ITSIteratorLazy<T extends Iterator<any> | Iterat",
     "ITSTypeOfIterator": "export type ITSTypeOfIterator<T extends ITSIteratorLazy<any>"
-  }
+  },
+  "references": {}
 }

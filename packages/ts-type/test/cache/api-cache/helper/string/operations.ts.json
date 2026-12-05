@@ -8,5 +8,6 @@
     "ITSIncludes": "export type ITSIncludes<S extends string, Search extends str",
     "ITSStartsWith": "export type ITSStartsWith<S extends string, Prefix extends s",
     "ITSEndsWith": "export type ITSEndsWith<S extends string, Suffix extends str"
-  }
+  },
+  "references": {}
 }

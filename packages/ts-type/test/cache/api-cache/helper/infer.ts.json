@@ -2,5 +2,6 @@
   "type": {
     "ITSValueOfMember": "export type ITSValueOfMember<T, K extends keyof T> = T exten",
     "ITSLengthOf": "export type ITSLengthOf<T extends {"
-  }
+  },
+  "references": {}
 }

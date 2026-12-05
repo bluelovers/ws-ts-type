@@ -4,5 +4,22 @@
     "ITSExtractEnumValue": "export type ITSExtractEnumValue<Enum extends ITSEnumLike, U ",
     "ITSNumberEnumToNumber": "export type ITSNumberEnumToNumber<T extends number> = ITSStr",
     "ITSNumberEnumAndNumber": "export type ITSNumberEnumAndNumber<T extends number> = Extra"
+  },
+  "references": {
+    "ITSValueOf": [
+      "helper/key-value.ts"
+    ],
+    "ITSToStringLiteral": [
+      "helper/string.ts"
+    ],
+    "ITSStringInferToNumber": [
+      "helper/string/infer.ts"
+    ],
+    "ITSEnumLike": [
+      "type/record/enum.ts"
+    ],
+    "ITSNumberEnumLike": [
+      "type/record/enum.ts"
+    ]
   }
 }

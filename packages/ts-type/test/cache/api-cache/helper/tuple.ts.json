@@ -1,5 +1,6 @@
 {
   "type": {
     "ITSTupleKeys": "export type ITSTupleKeys<T extends any[]> = Exclude<keyof T,"
-  }
+  },
+  "references": {}
 }

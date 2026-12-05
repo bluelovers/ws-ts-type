@@ -6,5 +6,22 @@
     "ITSRefineOverrideNarrowTypeWithAllKey": "export type ITSRefineOverrideNarrowTypeWithAllKey<T1 extends",
     "ITSRefineOverrideTypeWithSameKeyOnly": "export type ITSRefineOverrideTypeWithSameKeyOnly<T1 extends ",
     "ITSRefineOverrideTypeWithAllKey": "export type ITSRefineOverrideTypeWithAllKey<T1 extends (keyo"
+  },
+  "references": {
+    "I_TypeNever": [
+      "internal/token.ts"
+    ],
+    "ITSLogicIsNever": [
+      "logic/never.ts"
+    ],
+    "ITSRecordWithKeysFrom": [
+      "type/record.ts"
+    ],
+    "ITSKeyofBothSame": [
+      "helper/keyof/key.ts"
+    ],
+    "ITSLogic_IsStringLiteral": [
+      "logic/string/string-literal.ts"
+    ]
   }
 }

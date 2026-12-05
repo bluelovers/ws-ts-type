@@ -3,5 +3,6 @@
     "ITSOmitIndexSignatures": "export type ITSOmitIndexSignatures<T extends Record<any, any",
     "ITSKnownKeys": "export type ITSKnownKeys<T extends Record<any, any>> = keyof",
     "ITSKnownKeys2": "export type ITSKnownKeys2<T> = {"
-  }
+  },
+  "references": {}
 }

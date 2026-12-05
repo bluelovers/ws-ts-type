@@ -1,5 +1,13 @@
 {
   "type": {
     "ITSPickOne": "export type ITSPickOne<T, Keys extends keyof T = keyof T> = "
+  },
+  "references": {
+    "ITSRequireOnlyOne": [
+      "type/record.ts"
+    ],
+    "ITSPartialRecord": [
+      "type/record/partial.ts"
+    ]
   }
 }

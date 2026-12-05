@@ -2,5 +2,6 @@
   "type": {
     "ITSGenerator": "export type ITSGenerator<T = unknown, TReturn = T, TNext = T",
     "ITSAsyncGenerator": "export type ITSAsyncGenerator<T = unknown, TReturn = T, TNex"
-  }
+  },
+  "references": {}
 }

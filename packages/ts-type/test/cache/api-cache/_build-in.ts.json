@@ -10,5 +10,6 @@
     "ITSMethodDecorator": "export type ITSMethodDecorator = <T>(target: object,",
     "ITSParameterDecorator": "export type ITSParameterDecorator = (target: object, propert",
     "ITSNonNullable": "export type ITSNonNullable<T> = NonNullable<T>;"
-  }
+  },
+  "references": {}
 }

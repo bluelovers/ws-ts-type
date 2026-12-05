@@ -7,5 +7,10 @@
     "ITSLogic_IsEmptyObject": "export type ITSLogic_IsEmptyObject<T, Y = true, N = false> =",
     "ITSLogic_IsEmptyObject_UnionAll": "export type ITSLogic_IsEmptyObject_UnionAll<T, Y = true, N =",
     "ITSLogic_IsEmptyObjectAndRecord_UnionAll": "export type ITSLogic_IsEmptyObjectAndRecord_UnionAll<T, Y = "
+  },
+  "references": {
+    "ITSEmptyRecord": [
+      "type/record/empty.ts"
+    ]
   }
 }

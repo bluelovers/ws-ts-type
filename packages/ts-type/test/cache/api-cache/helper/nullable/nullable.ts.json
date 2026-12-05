@@ -5,5 +5,6 @@
     "ITSOptinal": "export type ITSOptinal<T> = T | undefined;",
     "ITSUnpackedNullable": "export type ITSUnpackedNullable<T> = T extends null | undefi",
     "ITSExtractNullable": "export type ITSExtractNullable<T> = Extract<T, null | undefi"
-  }
+  },
+  "references": {}
 }

@@ -10,5 +10,10 @@
     "ITSAnyFunction": "export type ITSAnyFunction = ITSTypeFunction<any>;",
     "ITSBasicPrimitive": "export type ITSBasicPrimitive = (number & {}) | (string & {}",
     "ITSNullPrimitive": "export type ITSNullPrimitive = null | undefined;"
+  },
+  "references": {
+    "ITSTypeFunction": [
+      "generic.ts"
+    ]
   }
 }

@@ -9,5 +9,10 @@
     "ITSExcludeFilterKeysPropertyKey": "export type ITSExcludeFilterKeysPropertyKey<T, ExcludeKeys e",
     "ITSExcludeFilterKeys": "export type ITSExcludeFilterKeys<T, ExcludeKeys extends Prop",
     "ITSExtractKeysV13": "export type ITSExtractKeysV13<T, IncludeKeys extends Propert"
+  },
+  "references": {
+    "ITSTypeAndStringLiteral": [
+      "helper/string.ts"
+    ]
   }
 }

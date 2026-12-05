@@ -1,5 +1,10 @@
 {
   "type": {
     "ITSEmptyTuple": "export type ITSEmptyTuple = ITSArrayListMaybeReadonly<never>"
+  },
+  "references": {
+    "ITSArrayListMaybeReadonly": [
+      "type/base.ts"
+    ]
   }
 }

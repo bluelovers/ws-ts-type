@@ -1,5 +1,6 @@
 {
   "type": {
     "ITSKeyIsPartialOfRecord": "export type ITSKeyIsPartialOfRecord<T, K extends keyof T> = "
-  }
+  },
+  "references": {}
 }

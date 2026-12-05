@@ -9,5 +9,10 @@
     "ITSReadonlyToWriteableArray": "export type ITSReadonlyToWriteableArray<T extends readonly a",
     "ITSWriteableDeep": "export type ITSWriteableDeep<T, K extends keyof T = keyof T>",
     "ITSReadonlyDeep": "export type ITSReadonlyDeep<T, K extends keyof T = keyof T> "
+  },
+  "references": {
+    "ITSValueOfArray": [
+      "helper/key-value.ts"
+    ]
   }
 }

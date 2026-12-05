@@ -2,5 +2,6 @@
   "type": {
     "ITSEmptyRecordByKeys": "export type ITSEmptyRecordByKeys<K extends PropertyKey> = Re",
     "ITSEmptyRecord": "export type ITSEmptyRecord = ITSEmptyRecordByKeys<PropertyKe"
-  }
+  },
+  "references": {}
 }
