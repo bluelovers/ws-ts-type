@@ -99,7 +99,7 @@
   },
   "dependencies": {
     "array-hyper-unique": "^2.1.10",
-    "axios": "^1.21.0",
+    "axios": "^1.22.0",
     "bluebird": "^3.7.2",
     "dot-values2": "^2.0.7",
     "error-stack2": "^2.0.7",
@@ -109,8 +109,8 @@
     "json-schema-to-typescript": "^16.0.0",
     "ts-toolbelt": "*",
     "tsd": "^0.33.0",
-    "typescript": "^6.0.3",
-    "upath2": "^3.1.25"
+    "typescript": "<7 >=6.0.3",
+    "upath2": "^3.1.28"
   },
   "devDependencies": {
     "@bluelovers/fast-glob": "^3.0.4",
@@ -119,7 +119,7 @@
     "@types/fs-extra": "*",
     "@types/jest": "^30.0.0",
     "@types/node": "*",
-    "@yarn-tool/require-resolve": "^4.0.16",
+    "@yarn-tool/require-resolve": "^4.0.20",
     "@yarn-tool/ws-find-up-paths": "*"
   }
 }

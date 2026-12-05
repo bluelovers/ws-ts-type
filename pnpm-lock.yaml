@@ -12,8 +12,8 @@ importers:
         specifier: ^2.1.10
         version: 2.1.10(ts-toolbelt@9.6.0)
       axios:
-        specifier: ^1.21.0
-        version: 1.21.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+        specifier: ^1.22.0
+        version: 1.22.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       bluebird:
         specifier: ^3.7.2
         version: 3.7.2
@@ -42,11 +42,11 @@ importers:
         specifier: ^0.33.0
         version: 0.33.0
       typescript:
-        specifier: ^6.0.3
+        specifier: <7 >=6.0.3
         version: 6.0.3
       upath2:
-        specifier: ^3.1.25
-        version: 3.1.25(ts-toolbelt@9.6.0)
+        specifier: ^3.1.28
+        version: 3.1.28(ts-toolbelt@9.6.0)
     devDependencies:
       '@bluelovers/fast-glob':
         specifier: ^3.0.4
@@ -67,8 +67,8 @@ importers:
         specifier: '*'
         version: 25.3.5
       '@yarn-tool/require-resolve':
-        specifier: ^4.0.16
-        version: 4.0.16(ts-toolbelt@9.6.0)
+        specifier: ^4.0.20
+        version: 4.0.20(ts-toolbelt@9.6.0)
       '@yarn-tool/ws-find-up-paths':
         specifier: '*'
         version: 1.0.16(ts-toolbelt@9.6.0)
@@ -89,8 +89,8 @@ importers:
         version: link:../../ts-type
     devDependencies:
       '@types/node':
-        specifier: ^26.6.6
-        version: 26.6.6
+        specifier: ^26.6.11
+        version: 26.6.11
 
   packages/@ts-type/object-freeze:
     dependencies:
@@ -171,8 +171,8 @@ importers:
   packages/ts-type-predicates:
     devDependencies:
       '@types/node':
-        specifier: ^26.6.6
-        version: 26.6.6
+        specifier: ^26.6.11
+        version: 26.6.11
 
 packages:
 
@@ -575,8 +575,8 @@ packages:
   '@lazy-glob/util@1.0.12':
     resolution: {integrity: sha512-7zT1wHP3lMfSdlS+1KKrMj1qZmrKXsCHzHNsdHvI12UclJxMAIr0PLVBvAbp+imKhgoGNEnkhj12jga1nT4oCQ==}
 
-  '@lazy-node/types-path@1.0.3':
-    resolution: {integrity: sha512-5Bnl5s5jh7o14i0oa7gj+Y0fDLIlri3+KVZmv4gk0OFGuOrOEmWBBCI9ky3Syip5g/yPHZdfa+WO5BVJMUpMdw==}
+  '@lazy-node/types-path@1.0.6':
+    resolution: {integrity: sha512-2Dw0yorm19vLR+LlIaCIBBRldQRAKn8TeXCLNxsPJqLBYf/cIgyVtQp9ztuSPylceI1b5eyXdtt/aHEMjIEabg==}
 
   '@lazy-spawn/stringify@2.0.3':
     resolution: {integrity: sha512-THukd73bJlnTCILTkTtfJKlewyIvKjY7w2Tf4pwt9qmksgBJXaNi6CJW6sWf41x5y+q7K8UfH5+sEnP+Haz0dw==}
@@ -624,8 +624,8 @@ packages:
   '@ts-type/package-dts@2.0.8':
     resolution: {integrity: sha512-LJ0oxAGTwy2imOYXkQQrgu+dUQKhyGilJYDlUuX98IiV15Zvv8KrX04PLR2KN7F3UfZBgfni2KoHHEW87ARJPg==}
 
-  '@ts-type/package-dts@3.0.14':
-    resolution: {integrity: sha512-I+w4Yi/Rh1RI8+dR+xzwoJX89w7+Atz8ciyAoH7x0DlEXw1/iJyFz/py8H1N0qO0mxKETxsi6iJ14mMT8toSxQ==}
+  '@ts-type/package-dts@3.0.20':
+    resolution: {integrity: sha512-aNomRv67fP7a0vmXs774IkzYHgx6z7AnD3an7N9wb4AwsDC5fI7hIXo+tHKD4pKn63F5Y8jWnhJbENjBnf2XcQ==}
 
   '@tsd/typescript@5.9.3':
     resolution: {integrity: sha512-JSSdNiS0wgd8GHhBwnMAI18Y8XPhLVN+dNelPfZCXFhy9Lb3NbnFyp9JKxxr54jSUkEJPk3cidvCoHducSaRMQ==}
@@ -691,8 +691,8 @@ packages:
   '@types/node@25.5.0':
     resolution: {integrity: sha512-jp2P3tQMSxWugkCUKLRPVUpGaL5MVFwF8RDuSRztfwgN1wmqJeMSbKlnEtQqU8UrhTmzEmZdu2I6v2dpp7XIxw==}
 
-  '@types/node@26.6.6':
-    resolution: {integrity: sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog==}
+  '@types/node@26.6.11':
+    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
 
   '@types/normalize-package-data@2.4.4':
     resolution: {integrity: sha512-37i+OaWTh9qeK4LSHPsyRC7NahnGotNuZvjLSgcPzblpHB3rrCJxAOgI5gCdKm7coonsaX1Of0ILiTcnZjbfxA==}
@@ -721,17 +721,17 @@ packages:
   '@yarn-tool/find-root@2.0.17':
     resolution: {integrity: sha512-qxHDetoenMyais0G0x+lv1HNwnKlIDZWmpGsaJ8ZZBLy/25THLavzzP5cnpDj504rRuL50TJLhTfN4ZxO0ZOlA==}
 
-  '@yarn-tool/fnm-detect@1.0.15':
-    resolution: {integrity: sha512-GAHR0iPd5vMO5pi2plb0BSnDCju9Nhuoer4WTY2n9gFYuHqswG6/iyNDyQ/1MG57p9NeFhliiVjMvs5JMrnOAQ==}
+  '@yarn-tool/fnm-detect@1.0.19':
+    resolution: {integrity: sha512-bBUGopJBbKWgLzPMRiMsJXuFuJpQznXMWAZSNnhk3B9G3LZH18PUqbZUTQ6GCr9SKOkxOBBv3E/bjEcFQVln/g==}
 
-  '@yarn-tool/get-global-dirs@1.0.11':
-    resolution: {integrity: sha512-TIHwPPpfQoO51dDpMdiUGT4cPqjkjwf1npoxRJIN/RazdOY6II6RgCKbgH4tJW0GuLX0+P5fYQ8g5tEb/c4ziw==}
+  '@yarn-tool/get-global-dirs@1.0.13':
+    resolution: {integrity: sha512-wj+bg8Tzxj+P3laEFnAHiyvsl831dIe2Xwj1D/dVFwEI/q2NP8DIC6QwC1DkXosMxV+2rkCUiNiS7d7zEEI/nQ==}
 
-  '@yarn-tool/get-paths-by-type@2.0.26':
-    resolution: {integrity: sha512-DwJzzpniMZytZTVS/3OBBKSDZ/+4Cji/ejL6vAMbk9IPGgEFgV5nd9pVfk1RQyRDkN7NTUNqxbB2BvaLnlTaBw==}
+  '@yarn-tool/get-paths-by-type@2.0.30':
+    resolution: {integrity: sha512-ra8m2M2HmMryqz8SuGc7JBomMT4JRf5r5gMfBX1il2k9w4GXQWtWAVJLXyfVjYk5ksA98OXC8L25CSTJF+LOkQ==}
 
-  '@yarn-tool/require-resolve@4.0.16':
-    resolution: {integrity: sha512-l3t/Qh90d7eAKK+68TmqAQtOjA7cCmV6x6RdJCWvmxj602S1+KcfW3MJNH7qjRnR/ID0YAKfz8IXeA4Vq1mcOg==}
+  '@yarn-tool/require-resolve@4.0.20':
+    resolution: {integrity: sha512-ZE6gyK3FewRJYqkUSTc90hGGn6WZPbYeZkpLPgOH76iT+t0MvlXAFlLzvVjDX8wNPkWw8ugCgnCAlXMyFVLNEQ==}
 
   '@yarn-tool/ws-find-up-paths@1.0.16':
     resolution: {integrity: sha512-P55lwde5kS5xJclOGSp+qyXAGPqOWCbivO93K5AT2oq00NuUMNREZvDgeaeHMIcTkWi3cecxc0NYg2Qkuu/HWg==}
@@ -813,8 +813,8 @@ packages:
   asynckit@0.4.0:
     resolution: {integrity: sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q==}
 
-  axios@1.21.0:
-    resolution: {integrity: sha512-YCzXMB53Q9PZBsh7yN7wtapit4WepwcHS2fP8QhGsBxSz5YtgYobV7GGlWlAJi+RxfU77GQTQi2DSLUma42EYA==}
+  axios@1.22.0:
+    resolution: {integrity: sha512-lVasoE0YvI6ep7jo1dAsukB7lV6VO7uqQZv03ylIc4g7Y2Vamnl0Fim+EBPgp24gUPgqbDXRAMvynAW4KK119g==}
 
   babel-jest@27.5.1:
     resolution: {integrity: sha512-cdQ5dXjGRd0IBRATiQ4mZGlGlRE8kJpjPOixdNRdT+m3UcNqmYWN6rK6nvtXYfY3D76cb8s/O1Ss8ea24PIwcg==}
@@ -1211,8 +1211,8 @@ packages:
   find-yarn-workspace-root2@1.2.52:
     resolution: {integrity: sha512-67Gr4987ywVQuZ4Wtw/jYkwZre2gZsZExeokgfceoXpWuzh/qsWb+kLyRtb8iUzreQstulWibZDU0Y7szbNkzg==}
 
-  follow-redirects@1.16.0:
-    resolution: {integrity: sha512-y5rN/uOsadFT/JfYwhxRS5R7Qce+g3zG97+JrtFZlC9klX/W5hD7iiLzScI4nZqUS7DNUdhPgw4xI8W2LuXlUw==}
+  follow-redirects@1.16.3:
+    resolution: {integrity: sha512-toOSoqN6d51Wjf1aOFJYcoVv1aND9rj/CwjLU0Vz40oDuSpWDayCeKe4JpL5NL0WdFvoOOCI3BRo69HahjbR1A==}
     engines: {node: '>=4.0'}
     peerDependencies:
       debug: '*'
@@ -1901,8 +1901,8 @@ packages:
     resolution: {integrity: sha512-AVbw3UJ2e9bq64vSaS9Am0fje1Pa8pbGqTTsmXfaIiMpnr5DlDhfJOuLj9Sf95ZPVDAUerDfEk88MPmPe7UCQg==}
     engines: {node: '>=0.10.0'}
 
-  path-is-network-drive@1.0.24:
-    resolution: {integrity: sha512-sux7NWiMq/ul8EEQTQbdM1m/zr+Rrq11/P9tEBgxMgTnVHS8f54tQm0kfrTxkvPNg/OVkRjHNgSia5VxnawOZg==}
+  path-is-network-drive@1.0.26:
+    resolution: {integrity: sha512-7S3lYeqz8XR0tweOJPxvmjpIWqR0qaOScAc+3jnEdVcGmFtJSSa2bsvGlluodU6T67SdXCulA0QkdlSS8ti0vQ==}
 
   path-is-same@1.0.29:
     resolution: {integrity: sha512-9YQfgkPIbiEC24XhFjILOp2BvqXMFfgu5up9MdHNUQFnPVG31BzTiPv4O8bv4DCnpPg8pHXVpPkfopnAcvHoFw==}
@@ -1917,8 +1917,8 @@ packages:
   path-parse@1.0.7:
     resolution: {integrity: sha512-LDJzPVEEEPR+y48z93A0Ed0yXb8pAByGWo/k5YYdYgpY2/2EsOsksJrq7lOHxryrVOn1ejG6oAp8ahvOIQD8sw==}
 
-  path-strip-sep@1.0.21:
-    resolution: {integrity: sha512-V5Lvyhx0fE6/wEk/YseTtoRQIaD32cepnzrQ1b3kOzOxxDoSglry8IZ1b6LPObIeIbpC0+i9ygUsBNhkOttQKw==}
+  path-strip-sep@1.0.23:
+    resolution: {integrity: sha512-yjCslRDPrhqPNeif15Zjo7yGzwyAuw8IBQef0eQixXYhPeZ7fLoZT3nZh3+a7VFX5oZEzQ2inYIN2ZshfXuCTw==}
 
   path-type@4.0.0:
     resolution: {integrity: sha512-gDKb8aZMDeD/tZWs9P6+q0J9Mwkdl6xMV8TjnGP3qJVJ06bdMgkbBlLU8IdfOsIsFz2BW1rNVT3XuNEl8zPAvw==}
@@ -1978,10 +1978,6 @@ packages:
   prompts@2.4.2:
     resolution: {integrity: sha512-NxNv/kLguCA7p3jE8oL2aEBsrJWgAakBpgmgK6lpPWV+WuOmY6r2/zbAVnP+T8bQlA0nzHXSJSJW0Hq7ylaD2Q==}
     engines: {node: '>= 6'}
-
-  proxy-from-env@2.1.0:
-    resolution: {integrity: sha512-cJ+oHTW1VAEa8cJslgmUZrc+sjRKgAKl3Zyse6+PV38hZe/V6Z14TbCuXcan9F9ghlz4QrFr2c92TNF82UkYHA==}
-    engines: {node: '>=10'}
 
   psl@1.15.0:
     resolution: {integrity: sha512-JZd3gMVBAVQkSs6HdNZo9Sdo0LNcQeMNP3CozBJb3JYC/QUYZTnKxP+f8oWRX4rHP5EurWxqAHTSwUCjlNKa1w==}
@@ -2301,6 +2297,11 @@ packages:
     peerDependencies:
       ts-toolbelt: ^9.6.0
 
+  ts-type@3.0.24:
+    resolution: {integrity: sha512-NOlZgJLPCAmdr+/q48KXcGVzHe0Jmpi9dYaE/uHI/cotDZxJWvO24WQXTrSgO4qbuFlrTd/GFfZ6/2jQENxJoQ==}
+    peerDependencies:
+      ts-toolbelt: ^9.6.0
+
   ts-type@3.0.8:
     resolution: {integrity: sha512-DAuveqHehSx5vU/02Qe3cJEwnZvnKKXoHK9bClBg2QXYto9Vaz9HiK3KhGa1UOi1Q/tJuSMUV5TBN8MNDgTLzA==}
     peerDependencies:
@@ -2369,8 +2370,8 @@ packages:
     resolution: {integrity: sha512-gptHNQghINnc/vTGIk0SOFGFNXw7JVrlRUtConJRlvaw6DuX0wO5Jeko9sWrMBhh+PsYAZ7oXAiOnf/UKogyiw==}
     engines: {node: '>= 10.0.0'}
 
-  upath2@3.1.25:
-    resolution: {integrity: sha512-fPfgMpV+E3tcLMOdeJzQihp8D06q6Ro97gSdyMMNBoQg/w7LcLqf0+TiFvYdJzcxu02OMDM3nnTdl8EIFHfnBw==}
+  upath2@3.1.28:
+    resolution: {integrity: sha512-WxWarH695YubevOM1NMxsAPg17zz1wsAMe3R1Mxft3yfeOCyUVC59XAegXy6X+jslyCjIRtuyk+nFx0D1kpJjA==}
 
   update-browserslist-db@1.2.3:
     resolution: {integrity: sha512-Js0m9cx+qOgDxo0eMiFGEueWztz+d4+M3rGlmKPT+T4IS/jP4ylw3Nwpu6cpTTP8R1MAC1kF4VbdLt3ARf209w==}
@@ -3180,10 +3181,10 @@ snapshots:
       globby: 12.2.0
       tslib: 2.8.1
 
-  '@lazy-node/types-path@1.0.3(ts-toolbelt@9.6.0)':
+  '@lazy-node/types-path@1.0.6(ts-toolbelt@9.6.0)':
     dependencies:
-      '@types/node': 25.5.0
-      ts-type: 3.0.1(ts-toolbelt@9.6.0)
+      '@types/node': 25.3.5
+      ts-type: 3.0.23(ts-toolbelt@9.6.0)
       tslib: 2.9.1
     transitivePeerDependencies:
       - ts-toolbelt
@@ -3252,11 +3253,11 @@ snapshots:
     transitivePeerDependencies:
       - ts-toolbelt
 
-  '@ts-type/package-dts@3.0.14(ts-toolbelt@9.6.0)':
+  '@ts-type/package-dts@3.0.20(ts-toolbelt@9.6.0)':
     dependencies:
       '@types/semver': 7.8.0
-      ts-type: 3.0.18(ts-toolbelt@9.6.0)
-      tslib: 2.8.1
+      ts-type: 3.0.24(ts-toolbelt@9.6.0)
+      tslib: 2.9.1
     transitivePeerDependencies:
       - ts-toolbelt
 
@@ -3336,7 +3337,7 @@ snapshots:
     dependencies:
       undici-types: 7.18.2
 
-  '@types/node@26.6.6':
+  '@types/node@26.6.11':
     dependencies:
       undici-types: 8.9.0
 
@@ -3368,40 +3369,40 @@ snapshots:
       path-is-same: 1.0.29(ts-toolbelt@9.6.0)
       pkg-dir: 5.0.0
       tslib: 2.9.1
-      upath2: 3.1.25(ts-toolbelt@9.6.0)
+      upath2: 3.1.28(ts-toolbelt@9.6.0)
     transitivePeerDependencies:
       - ts-toolbelt
 
-  '@yarn-tool/fnm-detect@1.0.15(ts-toolbelt@9.6.0)':
+  '@yarn-tool/fnm-detect@1.0.19(ts-toolbelt@9.6.0)':
     dependencies:
       fs-extra: 11.4.1
       sort-object-keys2: 3.0.10
-      ts-type: 3.0.18(ts-toolbelt@9.6.0)
-      tslib: 2.8.1
-      upath2: 3.1.25(ts-toolbelt@9.6.0)
+      ts-type: 3.0.23(ts-toolbelt@9.6.0)
+      tslib: 2.9.1
+      upath2: 3.1.28(ts-toolbelt@9.6.0)
     transitivePeerDependencies:
       - ts-toolbelt
 
-  '@yarn-tool/get-global-dirs@1.0.11':
+  '@yarn-tool/get-global-dirs@1.0.13':
     dependencies:
       ini: 7.0.0
-      tslib: 2.8.1
+      tslib: 2.9.1
 
-  '@yarn-tool/get-paths-by-type@2.0.26(ts-toolbelt@9.6.0)':
+  '@yarn-tool/get-paths-by-type@2.0.30(ts-toolbelt@9.6.0)':
     dependencies:
-      '@yarn-tool/fnm-detect': 1.0.15(ts-toolbelt@9.6.0)
-      '@yarn-tool/get-global-dirs': 1.0.11
-      tslib: 2.8.1
+      '@yarn-tool/fnm-detect': 1.0.19(ts-toolbelt@9.6.0)
+      '@yarn-tool/get-global-dirs': 1.0.13
+      tslib: 2.9.1
     transitivePeerDependencies:
       - ts-toolbelt
 
-  '@yarn-tool/require-resolve@4.0.16(ts-toolbelt@9.6.0)':
+  '@yarn-tool/require-resolve@4.0.20(ts-toolbelt@9.6.0)':
     dependencies:
-      '@ts-type/package-dts': 3.0.14(ts-toolbelt@9.6.0)
-      '@yarn-tool/get-paths-by-type': 2.0.26(ts-toolbelt@9.6.0)
+      '@ts-type/package-dts': 3.0.20(ts-toolbelt@9.6.0)
+      '@yarn-tool/get-paths-by-type': 2.0.30(ts-toolbelt@9.6.0)
       pkg-dir: 5.0.0
-      tslib: 2.8.1
-      upath2: 3.1.25(ts-toolbelt@9.6.0)
+      tslib: 2.9.1
+      upath2: 3.1.28(ts-toolbelt@9.6.0)
     transitivePeerDependencies:
       - ts-toolbelt
 
@@ -3478,12 +3479,11 @@ snapshots:
 
   asynckit@0.4.0: {}
 
-  axios@1.21.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1):
+  axios@1.22.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
-      follow-redirects: 1.16.0(debug@4.4.3(supports-color@8.1.1))
+      follow-redirects: 1.16.3(debug@4.4.3(supports-color@8.1.1))
       form-data: 4.0.6
       https-proxy-agent: 5.0.1(supports-color@8.1.1)
-      proxy-from-env: 2.1.0
     transitivePeerDependencies:
       - debug
       - supports-color
@@ -3950,11 +3950,11 @@ snapshots:
       micromatch: 4.0.8
       pkg-dir: 5.0.0
       tslib: 2.9.1
-      upath2: 3.1.25(ts-toolbelt@9.6.0)
+      upath2: 3.1.28(ts-toolbelt@9.6.0)
     transitivePeerDependencies:
       - ts-toolbelt
 
-  follow-redirects@1.16.0(debug@4.4.3(supports-color@8.1.1)):
+  follow-redirects@1.16.3(debug@4.4.3(supports-color@8.1.1)):
     optionalDependencies:
       debug: 4.4.3(supports-color@8.1.1)
 
@@ -4030,7 +4030,7 @@ snapshots:
       '@bluelovers/string-natural-compare': 2.0.17
       '@lazy-glob/sort-entries': 1.0.12
       '@lazy-glob/util': 1.0.12
-      upath2: 3.1.25(ts-toolbelt@9.6.0)
+      upath2: 3.1.28(ts-toolbelt@9.6.0)
     transitivePeerDependencies:
       - ts-toolbelt
 
@@ -4904,14 +4904,14 @@ snapshots:
 
   path-is-absolute@1.0.1: {}
 
-  path-is-network-drive@1.0.24:
+  path-is-network-drive@1.0.26:
     dependencies:
       tslib: 2.9.1
 
   path-is-same@1.0.29(ts-toolbelt@9.6.0):
     dependencies:
       tslib: 2.9.1
-      upath2: 3.1.25(ts-toolbelt@9.6.0)
+      upath2: 3.1.28(ts-toolbelt@9.6.0)
     transitivePeerDependencies:
       - ts-toolbelt
 
@@ -4921,13 +4921,13 @@ snapshots:
     dependencies:
       path-is-same: 1.0.29(ts-toolbelt@9.6.0)
       tslib: 2.9.1
-      upath2: 3.1.25(ts-toolbelt@9.6.0)
+      upath2: 3.1.28(ts-toolbelt@9.6.0)
     transitivePeerDependencies:
       - ts-toolbelt
 
   path-parse@1.0.7: {}
 
-  path-strip-sep@1.0.21:
+  path-strip-sep@1.0.23:
     dependencies:
       tslib: 2.9.1
 
@@ -4981,8 +4981,6 @@ snapshots:
     dependencies:
       kleur: 3.0.3
       sisteransi: 1.0.5
-
-  proxy-from-env@2.1.0: {}
 
   psl@1.15.0:
     dependencies:
@@ -5301,7 +5299,14 @@ snapshots:
     dependencies:
       '@types/node': 25.3.5
       ts-toolbelt: 9.6.0
-      tslib: 2.8.1
+      tslib: 2.9.1
+      typedarray-dts: 1.0.0
+
+  ts-type@3.0.24(ts-toolbelt@9.6.0):
+    dependencies:
+      '@types/node': 25.3.5
+      ts-toolbelt: 9.6.0
+      tslib: 2.9.1
       typedarray-dts: 1.0.0
 
   ts-type@3.0.8(ts-toolbelt@9.6.0):
@@ -5358,12 +5363,12 @@ snapshots:
 
   universalify@2.0.1: {}
 
-  upath2@3.1.25(ts-toolbelt@9.6.0):
+  upath2@3.1.28(ts-toolbelt@9.6.0):
     dependencies:
-      '@lazy-node/types-path': 1.0.3(ts-toolbelt@9.6.0)
-      '@types/node': 25.5.0
-      path-is-network-drive: 1.0.24
-      path-strip-sep: 1.0.21
+      '@lazy-node/types-path': 1.0.6(ts-toolbelt@9.6.0)
+      '@types/node': 25.3.5
+      path-is-network-drive: 1.0.26
+      path-strip-sep: 1.0.23
       tslib: 2.9.1
     transitivePeerDependencies:
       - ts-toolbelt

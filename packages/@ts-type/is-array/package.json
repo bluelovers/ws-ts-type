@@ -117,7 +117,7 @@
     "ts-type": "^3.0.24"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6"
+    "@types/node": "^26.6.11"
   },
   "publishConfig": {
     "access": "public"
