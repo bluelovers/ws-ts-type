@@ -1,3 +1,11 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSOmitIndexSignatures": [
+      "helper/record/omit-index.ts"
+    ],
+    "ITSKnownKeys": [
+      "helper/record/omit-index.ts"
+    ]
+  }
 }

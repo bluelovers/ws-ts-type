@@ -1,3 +1,17 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSKeyOfRecordExtractReadonly": [
+      "helper/record.ts"
+    ],
+    "ITSKeyOfRecordExcludeReadonly": [
+      "helper/record.ts"
+    ],
+    "ITSKeyIsReadonlyOfRecord": [
+      "helper/record.ts"
+    ],
+    "ITSKeyIsNotReadonlyOfRecord": [
+      "helper/record.ts"
+    ]
+  }
 }

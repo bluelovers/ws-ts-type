@@ -1,3 +1,11 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSWrapFunctionPromise": [
+      "helper.ts"
+    ],
+    "ITSOverwriteThisFunction": [
+      "helper/overwrite.ts"
+    ]
+  }
 }

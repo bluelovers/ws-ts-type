@@ -1,3 +1,8 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSTupleKeys": [
+      "helper/tuple.ts"
+    ]
+  }
 }

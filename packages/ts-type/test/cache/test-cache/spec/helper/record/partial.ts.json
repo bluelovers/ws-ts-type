@@ -1,3 +1,17 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSMergeBoth": [
+      "type/record.ts"
+    ],
+    "ITSKeyIsPartialOfRecord": [
+      "helper/record/partial.ts"
+    ],
+    "ITSRecordExcludeToKey": [
+      "helper/record/pick-type.ts"
+    ],
+    "ITSKeyOfRecordExcludeToKey": [
+      "helper/record/pick-type.ts"
+    ]
+  }
 }

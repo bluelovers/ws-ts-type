@@ -1,3 +1,8 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSStringInferToNumber": [
+      "helper/string/infer.ts"
+    ]
+  }
 }

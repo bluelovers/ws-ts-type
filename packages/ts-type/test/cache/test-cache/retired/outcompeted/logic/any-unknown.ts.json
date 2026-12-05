@@ -2,5 +2,13 @@
   "type": {
     "ITSLogic_IsUnknown001": "export type ITSLogic_IsUnknown001<T, Y = true, N = false> = ",
     "ITSLogic_IsStrictlyUnknown": "export type ITSLogic_IsStrictlyUnknown<T, Y = true, N = fals"
+  },
+  "references": {
+    "ITSLogicIsAny": [
+      "logic/any.ts"
+    ],
+    "ITSLogic_IsUnknown": [
+      "logic/any.ts"
+    ]
   }
 }

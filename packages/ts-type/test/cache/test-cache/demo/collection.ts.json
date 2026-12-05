@@ -1,3 +1,20 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSValueOf": [
+      "helper/key-value.ts"
+    ],
+    "ITSValueOfIterator": [
+      "helper/key-value.ts"
+    ],
+    "ITSValueOfMap": [
+      "helper/key-value.ts"
+    ],
+    "ITSIteratorLazy": [
+      "helper/typeof.ts"
+    ],
+    "ITSTypeOfIterator": [
+      "helper/typeof.ts"
+    ]
+  }
 }

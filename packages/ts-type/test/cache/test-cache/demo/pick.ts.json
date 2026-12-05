@@ -1,3 +1,23 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSReadonlyToWriteableArray": [
+      "helper/readonly.ts"
+    ],
+    "ITSRequiredPick": [
+      "type/record.ts"
+    ],
+    "ITSPartialPick": [
+      "type/record.ts"
+    ],
+    "ITSPickExtra": [
+      "type/record.ts"
+    ],
+    "ITSRequiredWith": [
+      "type/record.ts"
+    ],
+    "ITSPartialWith": [
+      "type/record.ts"
+    ]
+  }
 }

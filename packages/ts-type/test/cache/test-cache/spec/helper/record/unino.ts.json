@@ -1,3 +1,26 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSRequiredWith": [
+      "type/record.ts"
+    ],
+    "ITSPartialWith": [
+      "type/record.ts"
+    ],
+    "ITSRequiredWithUnion": [
+      "type/record/union.ts"
+    ],
+    "ITSPartialWithUnion": [
+      "type/record/union.ts"
+    ],
+    "ITSUnionFlat": [
+      "type/record/union.ts"
+    ],
+    "ITSPartialWithUnionFlat": [
+      "type/record/union.ts"
+    ],
+    "ITSRequiredWithUnionFlat": [
+      "type/record/union.ts"
+    ]
+  }
 }

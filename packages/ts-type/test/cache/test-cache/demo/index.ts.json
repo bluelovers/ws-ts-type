@@ -1,5 +1,22 @@
 {
   "type": {
     "A2": "export type A2 = ITSOverwrite<A1, {"
+  },
+  "references": {
+    "ITSOverwriteReturnType": [
+      "helper.ts"
+    ],
+    "ITSWrapFunctionPromise": [
+      "helper.ts"
+    ],
+    "ITSOverwriteThisFunction": [
+      "helper/overwrite.ts"
+    ],
+    "ITSAwaitedReturnType": [
+      "helper/promise.ts"
+    ],
+    "ITSOverwrite": [
+      "type/record.ts"
+    ]
   }
 }

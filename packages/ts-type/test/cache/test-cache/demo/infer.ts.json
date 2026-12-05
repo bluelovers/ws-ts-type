@@ -1,3 +1,11 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSValueOfMember": [
+      "helper/infer.ts"
+    ],
+    "ITSLengthOf": [
+      "helper/infer.ts"
+    ]
+  }
 }

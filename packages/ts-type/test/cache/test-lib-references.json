@@ -1,0 +1,689 @@
+{
+  "referencedByFile": {
+    "demo/collection.ts": {
+      "ITSValueOf": [
+        "helper/key-value.ts"
+      ],
+      "ITSValueOfIterator": [
+        "helper/key-value.ts"
+      ],
+      "ITSValueOfMap": [
+        "helper/key-value.ts"
+      ],
+      "ITSIteratorLazy": [
+        "helper/typeof.ts"
+      ],
+      "ITSTypeOfIterator": [
+        "helper/typeof.ts"
+      ]
+    },
+    "demo/diff.ts": {
+      "ITSDiff": [
+        "type/record.ts"
+      ],
+      "ITSPickMember": [
+        "type/record.ts"
+      ],
+      "ITSPickNot": [
+        "type/record.ts"
+      ]
+    },
+    "demo/filter_class.ts": {
+      "ITSExclude2": [
+        "helper/filter.ts"
+      ],
+      "ITSExtract2": [
+        "helper/filter.ts"
+      ],
+      "ITSValueOf": [
+        "helper/key-value.ts"
+      ],
+      "ITSRecordExcludeToKey": [
+        "helper/record/pick-type.ts"
+      ],
+      "ITSRecordExtractToKey": [
+        "helper/record/pick-type.ts"
+      ],
+      "ITSKeyOfRecordExcludeToKey": [
+        "helper/record/pick-type.ts"
+      ],
+      "ITSPickRecordType": [
+        "helper/record/pick-type.ts"
+      ],
+      "ITSOmitRecordType": [
+        "helper/record/pick-type.ts"
+      ],
+      "ITSExcludeRecord": [
+        "helper/record/pick-type.ts"
+      ],
+      "ITSExcludeKeyofRecord": [
+        "helper/record/pick-type.ts"
+      ]
+    },
+    "demo/index.ts": {
+      "ITSOverwriteReturnType": [
+        "helper.ts"
+      ],
+      "ITSWrapFunctionPromise": [
+        "helper.ts"
+      ],
+      "ITSOverwriteThisFunction": [
+        "helper/overwrite.ts"
+      ],
+      "ITSAwaitedReturnType": [
+        "helper/promise.ts"
+      ],
+      "ITSOverwrite": [
+        "type/record.ts"
+      ]
+    },
+    "demo/infer.ts": {
+      "ITSValueOfMember": [
+        "helper/infer.ts"
+      ],
+      "ITSLengthOf": [
+        "helper/infer.ts"
+      ]
+    },
+    "demo/pick.ts": {
+      "ITSReadonlyToWriteableArray": [
+        "helper/readonly.ts"
+      ],
+      "ITSRequiredPick": [
+        "type/record.ts"
+      ],
+      "ITSPartialPick": [
+        "type/record.ts"
+      ],
+      "ITSPickExtra": [
+        "type/record.ts"
+      ],
+      "ITSRequiredWith": [
+        "type/record.ts"
+      ],
+      "ITSPartialWith": [
+        "type/record.ts"
+      ]
+    },
+    "demo/promise.ts": {},
+    "demo/require.ts": {
+      "ITSReadonlyToWriteableArray": [
+        "helper/readonly.ts"
+      ],
+      "ITSRequiredPick": [
+        "type/record.ts"
+      ],
+      "ITSPartialPick": [
+        "type/record.ts"
+      ],
+      "ITSPickExtra": [
+        "type/record.ts"
+      ],
+      "ITSRequiredWith": [
+        "type/record.ts"
+      ],
+      "ITSPartialWith": [
+        "type/record.ts"
+      ],
+      "ITSRequireAtLeastOne": [
+        "type/record.ts"
+      ],
+      "ITSRequireOnlyOne": [
+        "type/record.ts"
+      ]
+    },
+    "demo/same.ts": {
+      "ITSPickBothSame": [
+        "type/record.ts"
+      ],
+      "ITSPickBothDiff": [
+        "type/record.ts"
+      ],
+      "ITSPickBoth": [
+        "type/record.ts"
+      ],
+      "ITSKeyofSame": [
+        "helper/keyof/key.ts"
+      ],
+      "ITSKeyofBothSame": [
+        "helper/keyof/key.ts"
+      ],
+      "ITSKeyofBothDiff": [
+        "helper/keyof/key.ts"
+      ]
+    },
+    "demo/this.ts": {
+      "ITSWrapFunctionPromise": [
+        "helper.ts"
+      ],
+      "ITSOverwriteThisFunction": [
+        "helper/overwrite.ts"
+      ]
+    },
+    "demo/tuple/value.ts": {
+      "ITSValueOfArray": [
+        "helper/key-value.ts"
+      ],
+      "ITSValueOfArrayLike": [
+        "helper/key-value.ts"
+      ]
+    },
+    "spec/helper/intersection.ts": {
+      "ITSUnionToIntersection": [
+        "helper/intersection.ts"
+      ]
+    },
+    "spec/helper/overwrite.test-d.ts": {
+      "ITSOverwriteThisFunction": [
+        "helper/overwrite.ts"
+      ]
+    },
+    "spec/helper/promise.test-d.ts": {
+      "ITSAwaitedLazy": [
+        "helper/promise.ts"
+      ],
+      "ITSAwaitedReturnType": [
+        "helper/promise.ts"
+      ]
+    },
+    "spec/helper/tuple.ts": {
+      "ITSTupleKeys": [
+        "helper/tuple.ts"
+      ]
+    },
+    "spec/logic/any.test-d.ts": {
+      "ITSLogicIsAny": [
+        "logic/any.ts"
+      ],
+      "ITSLogicNotAny": [
+        "logic/any.ts"
+      ],
+      "ITSLogic_IsUnknown": [
+        "logic/any.ts"
+      ],
+      "ITSLogic_IsAnyOrUnknown": [
+        "logic/any.ts"
+      ],
+      "ITSLogic_IsAnyOrUnknownOrNever": [
+        "logic/any.ts"
+      ]
+    },
+    "spec/logic/empty.test-d.ts": {
+      "ITSLogicIsNever": [
+        "logic/never.ts"
+      ],
+      "ITSLogic_IsEmptyRecord": [
+        "logic/record/empty.ts"
+      ],
+      "ITSLogic_IsEmptyRecord_Whole": [
+        "logic/record/empty.ts"
+      ],
+      "ITSLogic_IsEmptyRecord_UnionAll": [
+        "logic/record/empty.ts"
+      ],
+      "ITSLogic_IsEmptyObject_Whole": [
+        "logic/record/empty.ts"
+      ],
+      "ITSLogic_IsEmptyObject": [
+        "logic/record/empty.ts"
+      ],
+      "ITSLogic_IsEmptyObject_UnionAll": [
+        "logic/record/empty.ts"
+      ],
+      "ITSLogic_IsEmptyObjectAndRecord_UnionAll": [
+        "logic/record/empty.ts"
+      ]
+    },
+    "spec/logic/union.test-d.ts": {
+      "ITSLogicIsSingleNonUnion01": [
+        "logic/union/index.ts"
+      ]
+    },
+    "spec/record/empty-test-d.ts": {
+      "ITSEmptyTuple": [
+        "type/tuple/empty.ts"
+      ]
+    },
+    "spec/record/enum.test-d.ts": {
+      "ITSPick": [
+        "_build-in.ts"
+      ],
+      "ITSReadonlyPick": [
+        "helper/readonly.ts"
+      ],
+      "ITSPropertyKey": [
+        "type/base.ts"
+      ],
+      "ITSPartialPick": [
+        "type/record.ts"
+      ],
+      "ITSNumberEnumToNumber": [
+        "helper/record/enum.ts"
+      ],
+      "ITSNumberEnumAndNumber": [
+        "helper/record/enum.ts"
+      ],
+      "ITSEnumLike": [
+        "type/record/enum.ts"
+      ],
+      "ITSStringEnumLike": [
+        "type/record/enum.ts"
+      ],
+      "ITSNumberEnumLike": [
+        "type/record/enum.ts"
+      ],
+      "ITSReadonlyRecord": [
+        "type/record/readonly.ts"
+      ]
+    },
+    "spec/record/merge.ts": {
+      "ITSMergeBoth": [
+        "type/record.ts"
+      ],
+      "ITSKeyIsPartialOfRecord": [
+        "helper/record/partial.ts"
+      ]
+    },
+    "spec/record/pick-one.test-d.ts": {
+      "ITSPickOne": [
+        "helper/record/pick-one.ts"
+      ]
+    },
+    "retired/outcompeted/logic/any-unknown.ts": {
+      "ITSLogicIsAny": [
+        "logic/any.ts"
+      ],
+      "ITSLogic_IsUnknown": [
+        "logic/any.ts"
+      ]
+    },
+    "spec/helper/array/readonly.ts": {
+      "ITSToReadonlyArray": [
+        "helper/array/readonly.ts"
+      ],
+      "ITSToWriteableArray": [
+        "helper/array/readonly.ts"
+      ]
+    },
+    "spec/helper/record/merge-refine.test-d.ts": {
+      "ITSKeyofBothSame": [
+        "helper/keyof/key.ts"
+      ],
+      "ITSRefineOverrideLooseTypeWithSameKeyOnly": [
+        "helper/record/merge-refine.ts"
+      ],
+      "ITSRefineOverrideLooseTypeWithAllKey": [
+        "helper/record/merge-refine.ts"
+      ],
+      "ITSRefineOverrideNarrowTypeWithSameKeyOnly": [
+        "helper/record/merge-refine.ts"
+      ],
+      "ITSRefineOverrideNarrowTypeWithAllKey": [
+        "helper/record/merge-refine.ts"
+      ],
+      "ITSRefineOverrideTypeWithSameKeyOnly": [
+        "helper/record/merge-refine.ts"
+      ],
+      "ITSRefineOverrideTypeWithAllKey": [
+        "helper/record/merge-refine.ts"
+      ]
+    },
+    "spec/helper/record/omit-index.ts": {
+      "ITSOmitIndexSignatures": [
+        "helper/record/omit-index.ts"
+      ],
+      "ITSKnownKeys": [
+        "helper/record/omit-index.ts"
+      ]
+    },
+    "spec/helper/record/partial.ts": {
+      "ITSMergeBoth": [
+        "type/record.ts"
+      ],
+      "ITSKeyIsPartialOfRecord": [
+        "helper/record/partial.ts"
+      ],
+      "ITSRecordExcludeToKey": [
+        "helper/record/pick-type.ts"
+      ],
+      "ITSKeyOfRecordExcludeToKey": [
+        "helper/record/pick-type.ts"
+      ]
+    },
+    "spec/helper/record/readonly-keys.ts": {
+      "ITSKeyOfRecordExtractReadonly": [
+        "helper/record.ts"
+      ],
+      "ITSKeyOfRecordExcludeReadonly": [
+        "helper/record.ts"
+      ],
+      "ITSKeyIsReadonlyOfRecord": [
+        "helper/record.ts"
+      ],
+      "ITSKeyIsNotReadonlyOfRecord": [
+        "helper/record.ts"
+      ]
+    },
+    "spec/helper/record/unino.ts": {
+      "ITSRequiredWith": [
+        "type/record.ts"
+      ],
+      "ITSPartialWith": [
+        "type/record.ts"
+      ],
+      "ITSRequiredWithUnion": [
+        "type/record/union.ts"
+      ],
+      "ITSPartialWithUnion": [
+        "type/record/union.ts"
+      ],
+      "ITSUnionFlat": [
+        "type/record/union.ts"
+      ],
+      "ITSPartialWithUnionFlat": [
+        "type/record/union.ts"
+      ],
+      "ITSRequiredWithUnionFlat": [
+        "type/record/union.ts"
+      ]
+    },
+    "spec/helper/string/infer.test-d.ts": {
+      "ITSStringInferToNumber": [
+        "helper/string/infer.ts"
+      ]
+    }
+  },
+  "referencedByType": {
+    "ITSValueOf": [
+      "demo/collection.ts",
+      "demo/filter_class.ts"
+    ],
+    "ITSValueOfIterator": [
+      "demo/collection.ts"
+    ],
+    "ITSValueOfMap": [
+      "demo/collection.ts"
+    ],
+    "ITSIteratorLazy": [
+      "demo/collection.ts"
+    ],
+    "ITSTypeOfIterator": [
+      "demo/collection.ts"
+    ],
+    "ITSDiff": [
+      "demo/diff.ts"
+    ],
+    "ITSPickMember": [
+      "demo/diff.ts"
+    ],
+    "ITSPickNot": [
+      "demo/diff.ts"
+    ],
+    "ITSExclude2": [
+      "demo/filter_class.ts"
+    ],
+    "ITSExtract2": [
+      "demo/filter_class.ts"
+    ],
+    "ITSRecordExcludeToKey": [
+      "demo/filter_class.ts",
+      "spec/helper/record/partial.ts"
+    ],
+    "ITSRecordExtractToKey": [
+      "demo/filter_class.ts"
+    ],
+    "ITSKeyOfRecordExcludeToKey": [
+      "demo/filter_class.ts",
+      "spec/helper/record/partial.ts"
+    ],
+    "ITSPickRecordType": [
+      "demo/filter_class.ts"
+    ],
+    "ITSOmitRecordType": [
+      "demo/filter_class.ts"
+    ],
+    "ITSExcludeRecord": [
+      "demo/filter_class.ts"
+    ],
+    "ITSExcludeKeyofRecord": [
+      "demo/filter_class.ts"
+    ],
+    "ITSOverwriteReturnType": [
+      "demo/index.ts"
+    ],
+    "ITSWrapFunctionPromise": [
+      "demo/index.ts",
+      "demo/this.ts"
+    ],
+    "ITSOverwriteThisFunction": [
+      "demo/index.ts",
+      "demo/this.ts",
+      "spec/helper/overwrite.test-d.ts"
+    ],
+    "ITSAwaitedReturnType": [
+      "demo/index.ts",
+      "spec/helper/promise.test-d.ts"
+    ],
+    "ITSOverwrite": [
+      "demo/index.ts"
+    ],
+    "ITSValueOfMember": [
+      "demo/infer.ts"
+    ],
+    "ITSLengthOf": [
+      "demo/infer.ts"
+    ],
+    "ITSReadonlyToWriteableArray": [
+      "demo/pick.ts",
+      "demo/require.ts"
+    ],
+    "ITSRequiredPick": [
+      "demo/pick.ts",
+      "demo/require.ts"
+    ],
+    "ITSPartialPick": [
+      "demo/pick.ts",
+      "demo/require.ts",
+      "spec/record/enum.test-d.ts"
+    ],
+    "ITSPickExtra": [
+      "demo/pick.ts",
+      "demo/require.ts"
+    ],
+    "ITSRequiredWith": [
+      "demo/pick.ts",
+      "demo/require.ts",
+      "spec/helper/record/unino.ts"
+    ],
+    "ITSPartialWith": [
+      "demo/pick.ts",
+      "demo/require.ts",
+      "spec/helper/record/unino.ts"
+    ],
+    "ITSRequireAtLeastOne": [
+      "demo/require.ts"
+    ],
+    "ITSRequireOnlyOne": [
+      "demo/require.ts"
+    ],
+    "ITSPickBothSame": [
+      "demo/same.ts"
+    ],
+    "ITSPickBothDiff": [
+      "demo/same.ts"
+    ],
+    "ITSPickBoth": [
+      "demo/same.ts"
+    ],
+    "ITSKeyofSame": [
+      "demo/same.ts"
+    ],
+    "ITSKeyofBothSame": [
+      "demo/same.ts",
+      "spec/helper/record/merge-refine.test-d.ts"
+    ],
+    "ITSKeyofBothDiff": [
+      "demo/same.ts"
+    ],
+    "ITSValueOfArray": [
+      "demo/tuple/value.ts"
+    ],
+    "ITSValueOfArrayLike": [
+      "demo/tuple/value.ts"
+    ],
+    "ITSUnionToIntersection": [
+      "spec/helper/intersection.ts"
+    ],
+    "ITSAwaitedLazy": [
+      "spec/helper/promise.test-d.ts"
+    ],
+    "ITSTupleKeys": [
+      "spec/helper/tuple.ts"
+    ],
+    "ITSLogicIsAny": [
+      "spec/logic/any.test-d.ts",
+      "retired/outcompeted/logic/any-unknown.ts"
+    ],
+    "ITSLogicNotAny": [
+      "spec/logic/any.test-d.ts"
+    ],
+    "ITSLogic_IsUnknown": [
+      "spec/logic/any.test-d.ts",
+      "retired/outcompeted/logic/any-unknown.ts"
+    ],
+    "ITSLogic_IsAnyOrUnknown": [
+      "spec/logic/any.test-d.ts"
+    ],
+    "ITSLogic_IsAnyOrUnknownOrNever": [
+      "spec/logic/any.test-d.ts"
+    ],
+    "ITSLogicIsNever": [
+      "spec/logic/empty.test-d.ts"
+    ],
+    "ITSLogic_IsEmptyRecord": [
+      "spec/logic/empty.test-d.ts"
+    ],
+    "ITSLogic_IsEmptyRecord_Whole": [
+      "spec/logic/empty.test-d.ts"
+    ],
+    "ITSLogic_IsEmptyRecord_UnionAll": [
+      "spec/logic/empty.test-d.ts"
+    ],
+    "ITSLogic_IsEmptyObject_Whole": [
+      "spec/logic/empty.test-d.ts"
+    ],
+    "ITSLogic_IsEmptyObject": [
+      "spec/logic/empty.test-d.ts"
+    ],
+    "ITSLogic_IsEmptyObject_UnionAll": [
+      "spec/logic/empty.test-d.ts"
+    ],
+    "ITSLogic_IsEmptyObjectAndRecord_UnionAll": [
+      "spec/logic/empty.test-d.ts"
+    ],
+    "ITSLogicIsSingleNonUnion01": [
+      "spec/logic/union.test-d.ts"
+    ],
+    "ITSEmptyTuple": [
+      "spec/record/empty-test-d.ts"
+    ],
+    "ITSPick": [
+      "spec/record/enum.test-d.ts"
+    ],
+    "ITSReadonlyPick": [
+      "spec/record/enum.test-d.ts"
+    ],
+    "ITSPropertyKey": [
+      "spec/record/enum.test-d.ts"
+    ],
+    "ITSNumberEnumToNumber": [
+      "spec/record/enum.test-d.ts"
+    ],
+    "ITSNumberEnumAndNumber": [
+      "spec/record/enum.test-d.ts"
+    ],
+    "ITSEnumLike": [
+      "spec/record/enum.test-d.ts"
+    ],
+    "ITSStringEnumLike": [
+      "spec/record/enum.test-d.ts"
+    ],
+    "ITSNumberEnumLike": [
+      "spec/record/enum.test-d.ts"
+    ],
+    "ITSReadonlyRecord": [
+      "spec/record/enum.test-d.ts"
+    ],
+    "ITSMergeBoth": [
+      "spec/record/merge.ts",
+      "spec/helper/record/partial.ts"
+    ],
+    "ITSKeyIsPartialOfRecord": [
+      "spec/record/merge.ts",
+      "spec/helper/record/partial.ts"
+    ],
+    "ITSPickOne": [
+      "spec/record/pick-one.test-d.ts"
+    ],
+    "ITSToReadonlyArray": [
+      "spec/helper/array/readonly.ts"
+    ],
+    "ITSToWriteableArray": [
+      "spec/helper/array/readonly.ts"
+    ],
+    "ITSRefineOverrideLooseTypeWithSameKeyOnly": [
+      "spec/helper/record/merge-refine.test-d.ts"
+    ],
+    "ITSRefineOverrideLooseTypeWithAllKey": [
+      "spec/helper/record/merge-refine.test-d.ts"
+    ],
+    "ITSRefineOverrideNarrowTypeWithSameKeyOnly": [
+      "spec/helper/record/merge-refine.test-d.ts"
+    ],
+    "ITSRefineOverrideNarrowTypeWithAllKey": [
+      "spec/helper/record/merge-refine.test-d.ts"
+    ],
+    "ITSRefineOverrideTypeWithSameKeyOnly": [
+      "spec/helper/record/merge-refine.test-d.ts"
+    ],
+    "ITSRefineOverrideTypeWithAllKey": [
+      "spec/helper/record/merge-refine.test-d.ts"
+    ],
+    "ITSOmitIndexSignatures": [
+      "spec/helper/record/omit-index.ts"
+    ],
+    "ITSKnownKeys": [
+      "spec/helper/record/omit-index.ts"
+    ],
+    "ITSKeyOfRecordExtractReadonly": [
+      "spec/helper/record/readonly-keys.ts"
+    ],
+    "ITSKeyOfRecordExcludeReadonly": [
+      "spec/helper/record/readonly-keys.ts"
+    ],
+    "ITSKeyIsReadonlyOfRecord": [
+      "spec/helper/record/readonly-keys.ts"
+    ],
+    "ITSKeyIsNotReadonlyOfRecord": [
+      "spec/helper/record/readonly-keys.ts"
+    ],
+    "ITSRequiredWithUnion": [
+      "spec/helper/record/unino.ts"
+    ],
+    "ITSPartialWithUnion": [
+      "spec/helper/record/unino.ts"
+    ],
+    "ITSUnionFlat": [
+      "spec/helper/record/unino.ts"
+    ],
+    "ITSPartialWithUnionFlat": [
+      "spec/helper/record/unino.ts"
+    ],
+    "ITSRequiredWithUnionFlat": [
+      "spec/helper/record/unino.ts"
+    ],
+    "ITSStringInferToNumber": [
+      "spec/helper/string/infer.test-d.ts"
+    ]
+  }
+}

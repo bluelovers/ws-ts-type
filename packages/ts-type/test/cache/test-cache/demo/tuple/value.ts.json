@@ -1,3 +1,11 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSValueOfArray": [
+      "helper/key-value.ts"
+    ],
+    "ITSValueOfArrayLike": [
+      "helper/key-value.ts"
+    ]
+  }
 }

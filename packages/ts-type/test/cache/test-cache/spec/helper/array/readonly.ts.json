@@ -1,3 +1,11 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSToReadonlyArray": [
+      "helper/array/readonly.ts"
+    ],
+    "ITSToWriteableArray": [
+      "helper/array/readonly.ts"
+    ]
+  }
 }

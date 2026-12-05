@@ -1,3 +1,23 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSPickBothSame": [
+      "type/record.ts"
+    ],
+    "ITSPickBothDiff": [
+      "type/record.ts"
+    ],
+    "ITSPickBoth": [
+      "type/record.ts"
+    ],
+    "ITSKeyofSame": [
+      "helper/keyof/key.ts"
+    ],
+    "ITSKeyofBothSame": [
+      "helper/keyof/key.ts"
+    ],
+    "ITSKeyofBothDiff": [
+      "helper/keyof/key.ts"
+    ]
+  }
 }

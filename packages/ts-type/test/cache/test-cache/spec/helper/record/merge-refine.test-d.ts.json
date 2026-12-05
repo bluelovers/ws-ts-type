@@ -1,3 +1,26 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSKeyofBothSame": [
+      "helper/keyof/key.ts"
+    ],
+    "ITSRefineOverrideLooseTypeWithSameKeyOnly": [
+      "helper/record/merge-refine.ts"
+    ],
+    "ITSRefineOverrideLooseTypeWithAllKey": [
+      "helper/record/merge-refine.ts"
+    ],
+    "ITSRefineOverrideNarrowTypeWithSameKeyOnly": [
+      "helper/record/merge-refine.ts"
+    ],
+    "ITSRefineOverrideNarrowTypeWithAllKey": [
+      "helper/record/merge-refine.ts"
+    ],
+    "ITSRefineOverrideTypeWithSameKeyOnly": [
+      "helper/record/merge-refine.ts"
+    ],
+    "ITSRefineOverrideTypeWithAllKey": [
+      "helper/record/merge-refine.ts"
+    ]
+  }
 }

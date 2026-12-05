@@ -1,3 +1,11 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSAwaitedLazy": [
+      "helper/promise.ts"
+    ],
+    "ITSAwaitedReturnType": [
+      "helper/promise.ts"
+    ]
+  }
 }

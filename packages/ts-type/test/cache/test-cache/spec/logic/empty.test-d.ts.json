@@ -1,3 +1,29 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSLogicIsNever": [
+      "logic/never.ts"
+    ],
+    "ITSLogic_IsEmptyRecord": [
+      "logic/record/empty.ts"
+    ],
+    "ITSLogic_IsEmptyRecord_Whole": [
+      "logic/record/empty.ts"
+    ],
+    "ITSLogic_IsEmptyRecord_UnionAll": [
+      "logic/record/empty.ts"
+    ],
+    "ITSLogic_IsEmptyObject_Whole": [
+      "logic/record/empty.ts"
+    ],
+    "ITSLogic_IsEmptyObject": [
+      "logic/record/empty.ts"
+    ],
+    "ITSLogic_IsEmptyObject_UnionAll": [
+      "logic/record/empty.ts"
+    ],
+    "ITSLogic_IsEmptyObjectAndRecord_UnionAll": [
+      "logic/record/empty.ts"
+    ]
+  }
 }

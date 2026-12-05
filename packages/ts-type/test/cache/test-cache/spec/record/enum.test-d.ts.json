@@ -1,3 +1,35 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSPick": [
+      "_build-in.ts"
+    ],
+    "ITSReadonlyPick": [
+      "helper/readonly.ts"
+    ],
+    "ITSPropertyKey": [
+      "type/base.ts"
+    ],
+    "ITSPartialPick": [
+      "type/record.ts"
+    ],
+    "ITSNumberEnumToNumber": [
+      "helper/record/enum.ts"
+    ],
+    "ITSNumberEnumAndNumber": [
+      "helper/record/enum.ts"
+    ],
+    "ITSEnumLike": [
+      "type/record/enum.ts"
+    ],
+    "ITSStringEnumLike": [
+      "type/record/enum.ts"
+    ],
+    "ITSNumberEnumLike": [
+      "type/record/enum.ts"
+    ],
+    "ITSReadonlyRecord": [
+      "type/record/readonly.ts"
+    ]
+  }
 }

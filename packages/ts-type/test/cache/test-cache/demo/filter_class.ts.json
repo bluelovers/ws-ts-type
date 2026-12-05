@@ -1,3 +1,35 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSExclude2": [
+      "helper/filter.ts"
+    ],
+    "ITSExtract2": [
+      "helper/filter.ts"
+    ],
+    "ITSValueOf": [
+      "helper/key-value.ts"
+    ],
+    "ITSRecordExcludeToKey": [
+      "helper/record/pick-type.ts"
+    ],
+    "ITSRecordExtractToKey": [
+      "helper/record/pick-type.ts"
+    ],
+    "ITSKeyOfRecordExcludeToKey": [
+      "helper/record/pick-type.ts"
+    ],
+    "ITSPickRecordType": [
+      "helper/record/pick-type.ts"
+    ],
+    "ITSOmitRecordType": [
+      "helper/record/pick-type.ts"
+    ],
+    "ITSExcludeRecord": [
+      "helper/record/pick-type.ts"
+    ],
+    "ITSExcludeKeyofRecord": [
+      "helper/record/pick-type.ts"
+    ]
+  }
 }

@@ -1,3 +1,8 @@
 {
-  "type": {}
+  "type": {},
+  "references": {
+    "ITSPickOne": [
+      "helper/record/pick-one.ts"
+    ]
+  }
 }
