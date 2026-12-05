@@ -78,8 +78,8 @@
     "preversion": "pnpm run test && node --run postpublish:git:commit",
     "prepublishOnly": "echo prepublishOnly",
     "postpublish:git:commit": "node --run postpublish:git:commit:index && node --run postpublish:git:commit:api-cache && node --run postpublish:git:commit:test",
-    "postpublish:git:commit:api-cache": "git add ./test/cache && git commit -m \"test(cache): update api-cache files\" ./test/cache & echo postpublish:git:commit:api-cache",
-    "postpublish:git:commit:index": "git commit -m \"build(release): update generated files\" ./lib/index.d.ts ./lib & echo postpublish:git:commit",
+    "postpublish:git:commit:api-cache": "tsx ./test/script/build-commit.ts api-cache & echo postpublish:git:commit:api-cache",
+    "postpublish:git:commit:index": "tsx ./test/script/build-commit.ts index & echo postpublish:git:commit",
     "postpublish:git:commit:test": "git add ./test/**/*.d.ts && git commit -m \"test(cache): update test dts\" ./test/**/*.d.ts & echo postpublish:git:commit:test",
     "ncu": "yarn-tool ncu -u",
     "sort-package-json": "yarn-tool sort",
@@ -107,6 +107,7 @@
   },
   "devDependencies": {
     "@bluelovers/fs-json": "^1.0.22",
+    "@git-lazy/spawn": "^2.0.3",
     "@ts-type/object-freeze": "^1.0.23",
     "fast-glob": "^3.3.3",
     "fs-extra": "^11.4.1"
