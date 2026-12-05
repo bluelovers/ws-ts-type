@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.0.27](https://github.com/bluelovers/ws-ts-type/compare/@ts-type/is-array@1.0.26...@ts-type/is-array@1.0.27) (2026-12-05)
+
+
+
+### 🛠　Build System
+
+* **deps:** 更新專案依賴版本以提升穩定性 ([90bae4e](https://github.com/bluelovers/ws-ts-type/commit/90bae4e14d8e29887fc77ff0820da461e2bf29c0))
+
+
 ## [1.0.26](https://github.com/bluelovers/ws-ts-type/compare/@ts-type/is-array@1.0.25...@ts-type/is-array@1.0.26) (2026-12-05)
 
 **Note:** Version bump only for package @ts-type/is-array
