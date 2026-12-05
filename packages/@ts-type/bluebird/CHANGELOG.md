@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.0.21](https://github.com/bluelovers/ws-ts-type/compare/@ts-type/bluebird@1.0.20...@ts-type/bluebird@1.0.21) (2026-12-05)
+
+**Note:** Version bump only for package @ts-type/bluebird
+
+
+
+
+
 ## [1.0.20](https://github.com/bluelovers/ws-ts-type/compare/@ts-type/bluebird@1.0.19...@ts-type/bluebird@1.0.20) (2026-11-28)
 
 

@@ -3,6 +3,48 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.0.24](https://github.com/bluelovers/ws-ts-type/compare/ts-type@3.0.23...ts-type@3.0.24) (2026-12-05)
+
+
+
+### 📦　Code Refactoring
+
+* **ts-type:** 優化發佈後的自動提交流程並新增類型測試 ([7e999ce](https://github.com/bluelovers/ws-ts-type/commit/7e999ceb21727610875de756e5681284be50e0ef))
+* **ts-type:** 提取型別掃描邏輯至獨立 helper ([57975a8](https://github.com/bluelovers/ws-ts-type/commit/57975a8d53f8940cf1ead451e55549f4e9018e15))
+
+
+### 🚨　Tests
+
+* **cache:** api-cache init ([15ae644](https://github.com/bluelovers/ws-ts-type/commit/15ae644f600d2321656a6a1699e4249e819eee3b))
+* **cache:** update api-cache files ([9d4c6d5](https://github.com/bluelovers/ws-ts-type/commit/9d4c6d5cf9f3009c783b80afa84d029a0b51077d))
+* **cache:** update test dts ([d2abf14](https://github.com/bluelovers/ws-ts-type/commit/d2abf1479833e1cb1bea8b6ebbac7b2fa7e0620a))
+* **cache:** update api-cache files ([82e1bfa](https://github.com/bluelovers/ws-ts-type/commit/82e1bfa965f3ad75c1aaf43c6245ea8a1a62c154))
+* **cache:** update api-cache files ([d1dd1cc](https://github.com/bluelovers/ws-ts-type/commit/d1dd1cc6ed336071e0752bc1df138e7912cdd0bc))
+* **cache:** update api-cache files ([d22fae3](https://github.com/bluelovers/ws-ts-type/commit/d22fae30d01948a232ba6cf233475f093ff10857))
+* **ts-type:** 新增用於建立 API 與測試快取的腳本 ([b48d828](https://github.com/bluelovers/ws-ts-type/commit/b48d8284389a1d62d0a87bba436c270bb96b2873))
+
+
+### 🛠　Build System
+
+* **release:** update generated files ([6a0553b](https://github.com/bluelovers/ws-ts-type/commit/6a0553b11b653ffa3bfd957dca89fd67bd0e0fb4))
+* **ts-type:** 引入自動化構建提交腳本以優化發佈流程 ([1f2f269](https://github.com/bluelovers/ws-ts-type/commit/1f2f269b1958ee35a140815269a43616fdefe87e))
+* **ts-type:** 更新構建腳本並新增測試定義檔 ([223bb36](https://github.com/bluelovers/ws-ts-type/commit/223bb360c92c0e944f0dd21e2ca4a3e769c4c6de))
+* **ts-type:** 新增 API 與測試快取自動化構建腳本 ([24e71eb](https://github.com/bluelovers/ws-ts-type/commit/24e71eb1b89703f78d1ba894b133023cc4ba4acf))
+
+
+### ⚙️　Continuous Integration
+
+* **ts-type:** 更新 AGENTS.md 並優化快取生成邏輯 ([cd07cb9](https://github.com/bluelovers/ws-ts-type/commit/cd07cb953e8c392482ca4f7b27ccca5b8ae6ccf5))
+
+
+### 🔖　Miscellaneous
+
+* . ([d30aa85](https://github.com/bluelovers/ws-ts-type/commit/d30aa85096523805ffe091f66b8a428988c723dd))
+* . ([ddbf605](https://github.com/bluelovers/ws-ts-type/commit/ddbf605b3a782414e73fc5128df4e89325af7731))
+* . ([86ca853](https://github.com/bluelovers/ws-ts-type/commit/86ca853a37ea2f026595fca102a51014921121f2))
+* . ([b2d4347](https://github.com/bluelovers/ws-ts-type/commit/b2d4347915eabe6bc6c1abfaa3a5e0c3acd420ef))
+
+
 ## [3.0.23](https://github.com/bluelovers/ws-ts-type/compare/ts-type@3.0.22...ts-type@3.0.23) (2026-11-28)
 
 

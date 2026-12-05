@@ -1,6 +1,6 @@
 {
   "name": "ts-type",
-  "version": "3.0.23",
+  "version": "3.0.24",
   "description": "TypeScript 類型工具庫：提供豐富的類型操作工具和重新導出的內建類型 / TypeScript type utility library: provides rich type manipulation utilities and re-exported built-in types",
   "keywords": [
     ".d.ts",
@@ -108,7 +108,7 @@
   "devDependencies": {
     "@bluelovers/fs-json": "^1.0.22",
     "@git-lazy/spawn": "^2.0.3",
-    "@ts-type/object-freeze": "^1.0.23",
+    "@ts-type/object-freeze": "^1.0.24",
     "fast-glob": "^3.3.3",
     "fs-extra": "^11.4.1"
   },
