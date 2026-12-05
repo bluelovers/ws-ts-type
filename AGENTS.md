@@ -7,6 +7,8 @@
 packages/ts-type 為純 TypeScript 型別工具庫
 所有 .js 皆為空檔案，僅用於支援 .d.ts 檔案的引入
 
+- `packages/ts-type/lib` 內僅需讀取 `.ts` 檔案；禁止讀取或確認無意義的 `.d.ts`、`.js` 檔案。
+
 ### 命名規範
 
 packages/ts-type
