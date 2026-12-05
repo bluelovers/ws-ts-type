@@ -150,9 +150,18 @@ importers:
         specifier: ^1.0.0
         version: 1.0.0
     devDependencies:
+      '@bluelovers/fs-json':
+        specifier: ^1.0.22
+        version: 1.0.22
       '@ts-type/object-freeze':
         specifier: ^1.0.23
         version: link:../@ts-type/object-freeze
+      fast-glob:
+        specifier: ^3.3.3
+        version: 3.3.3
+      fs-extra:
+        specifier: ^11.4.1
+        version: 11.4.1
 
   packages/ts-type-object-entries: {}
 
@@ -329,6 +338,9 @@ packages:
 
   '@bluelovers/fast-glob@3.0.4':
     resolution: {integrity: sha512-djAOOjDWXolYArm5NXxOIX7Q7OGhAaRtMs5F968OxelWkMUU6PyU6tS66CFykVON4U5y8jXcsnVAFCaeuf1nEA==}
+
+  '@bluelovers/fs-json@1.0.22':
+    resolution: {integrity: sha512-7jWTY+gl0AXpF4cs051fF0ZvzAObXzDS07P4zSwK3+EqFOTaFHJFJuiWFKO9o/E/Ia0eZiPPB/8iNMpgtf36rQ==}
 
   '@bluelovers/tsconfig@2.0.3':
     resolution: {integrity: sha512-bbGqvlH3SPDxm8omUjYq1zjhq3hyqPlx8lWeXPzXYzRAT03Wbi0ozzC8KSDUmE5Io9tuD4JSLv1d6Qloy72zMQ==}
@@ -1486,8 +1498,8 @@ packages:
     engines: {node: '>=6'}
     hasBin: true
 
-  jsonfile@6.2.0:
-    resolution: {integrity: sha512-FGuPw30AdOIUTRMC2OMRtQV+jkVj2cfPqSeWXv1NEAJ1qZ5zb1X6z1mFhbfOB/iy3ssJCD+3KuZ8r8C3uVFlAg==}
+  jsonfile@6.2.1:
+    resolution: {integrity: sha512-zwOTdL3rFQ/lRdBnntKVOX6k5cKJwEc1HdilT71BWEu7J41gXIB2MRp+vxduPSwZJPWBxEzv4yH1wYLJGUHX4Q==}
 
   kind-of@6.0.3:
     resolution: {integrity: sha512-dcS1ul+9tmeD95T+x28/ehLgd9mENa3LsvDTtzm3vyBEO7RPptvAD+t44WVXaUjTBRcrpFeFlC8WCruUR456hw==}
@@ -2382,6 +2394,14 @@ snapshots:
     dependencies:
       bluebird: 3.7.2
       fast-glob: 3.3.3
+
+  '@bluelovers/fs-json@1.0.22':
+    dependencies:
+      '@types/fs-extra': 11.0.4
+      '@types/jsonfile': 6.1.4
+      fs-extra: 11.4.1
+      jsonfile: 6.2.1
+      tslib: 2.9.1
 
   '@bluelovers/tsconfig@2.0.3':
     dependencies:
@@ -3280,7 +3300,7 @@ snapshots:
   fs-extra@11.4.1:
     dependencies:
       graceful-fs: 4.2.11
-      jsonfile: 6.2.0
+      jsonfile: 6.2.1
       universalify: 2.0.1
 
   fs-stat@1.0.29:
@@ -3999,7 +4019,7 @@ snapshots:
 
   json5@2.2.3: {}
 
-  jsonfile@6.2.0:
+  jsonfile@6.2.1:
     dependencies:
       universalify: 2.0.1
     optionalDependencies:
