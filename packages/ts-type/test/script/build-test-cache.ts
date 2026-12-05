@@ -4,6 +4,7 @@ import { join } from 'path';
 import { __ROOT, __TEST_CACHE, __TEST_ROOT } from '../__root';
 import { outputJSONSync } from '@bluelovers/fs-json';
 import { readFileSync } from 'fs';
+import { collectDuplicatedExportTypes, containsIdentifier, scanExportTypes } from '../lib-helper/scan-export-types';
 
 const API_CACHE_PATH = join(__TEST_CACHE, 'test-cache');
 
@@ -22,65 +23,77 @@ const files = globSync([
 
 outputJSONSync(join(__TEST_CACHE, 'test-file-list.json'), files);
 
-const seenMap = new Map<string, string[]>();
-const fileTypesMap = new Map<string, Record<string, string>>();
+const apiFileTypeMap: Record<string, Record<string, string>> = JSON.parse(readFileSync(join(__TEST_CACHE, 'api-file-type-map.json'), 'utf-8'));
 
-const EXPORT_TYPE_RE = /^export\s+type\s+([A-Za-z_$][\w$]*)/;
+const libTypeFilesMap = new Map<string, string[]>();
 
-for (const file of files)
+for (const [libFile, types] of Object.entries(apiFileTypeMap))
 {
-	const filePath = join(__TEST_ROOT, file);
-	const outputPath = join(API_CACHE_PATH, file + '.json');
-
-	const content = readFileSync(filePath, 'utf-8');
-
-	const type: Record<string, string> = {};
-
-	for (const line of content.split('\n'))
+	for (const typeName of Object.keys(types))
 	{
-		const match = EXPORT_TYPE_RE.exec(line);
+		const libFiles = libTypeFilesMap.get(typeName);
 
-		if (!match)
+		if (libFiles)
 		{
-			continue;
-		}
-
-		const typeName = match[1];
-		const snippet = line.trim().slice(0, 60);
-
-		type[typeName] = snippet;
-
-		const seen = seenMap.get(typeName);
-
-		if (seen)
-		{
-			seen.push(file);
+			if (!libFiles.includes(libFile))
+			{
+				libFiles.push(libFile);
+			}
 		}
 		else
 		{
-			seenMap.set(typeName, [file]);
+			libTypeFilesMap.set(typeName, [libFile]);
 		}
 	}
-
-	outputJSONSync(outputPath, {
-		type,
-	});
-
-	fileTypesMap.set(file, type);
 }
 
-const duplicatedTypes: Record<string, string[]> = {};
+const referencedByFile: Record<string, Record<string, string[]>> = {};
+const referencedByType: Record<string, string[]> = {};
 
-for (const [typeName, seenFiles] of seenMap)
-{
-	if (seenFiles.length > 1)
+const { seenMap, fileTypesMap } = scanExportTypes({
+	rootPath: __TEST_ROOT,
+	files,
+	cachePath: API_CACHE_PATH,
+	collectFileExtra: ({ file, content }) =>
 	{
-		duplicatedTypes[typeName] = seenFiles;
-	}
-}
+		const referencedTypes: Record<string, string[]> = {};
 
-outputJSONSync(join(__TEST_CACHE, 'test-duplicated-types.json'), duplicatedTypes);
+		for (const [typeName, libFiles] of libTypeFilesMap)
+		{
+			if (!containsIdentifier(content, typeName))
+			{
+				continue;
+			}
+
+			referencedTypes[typeName] = libFiles;
+
+			const referencingFiles = referencedByType[typeName];
+
+			if (referencingFiles)
+			{
+				referencingFiles.push(file);
+			}
+			else
+			{
+				referencedByType[typeName] = [file];
+			}
+		}
+
+		referencedByFile[file] = referencedTypes;
+
+		return {
+			references: referencedTypes,
+		};
+	},
+});
+
+outputJSONSync(join(__TEST_CACHE, 'test-duplicated-types.json'), collectDuplicatedExportTypes(seenMap));
 
 outputJSONSync(join(__TEST_CACHE, 'test-file-type-map.json'), Object.fromEntries(fileTypesMap));
+
+outputJSONSync(join(__TEST_CACHE, 'test-lib-references.json'), {
+	referencedByFile,
+	referencedByType,
+});
 
 
