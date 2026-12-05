@@ -284,6 +284,14 @@
         "helper/record/partial.ts"
       ]
     },
+    "spec/record/optional-never.test-d.ts": {
+      "ITSPickAndNeverOther": [
+        "type/record.ts"
+      ],
+      "ITSNeverWith": [
+        "type/record.ts"
+      ]
+    },
     "spec/record/pick-one.test-d.ts": {
       "ITSPickOne": [
         "helper/record/pick-one.ts"
@@ -621,6 +629,12 @@
     "ITSKeyIsPartialOfRecord": [
       "spec/record/merge.ts",
       "spec/helper/record/partial.ts"
+    ],
+    "ITSPickAndNeverOther": [
+      "spec/record/optional-never.test-d.ts"
+    ],
+    "ITSNeverWith": [
+      "spec/record/optional-never.test-d.ts"
     ],
     "ITSPickOne": [
       "spec/record/pick-one.test-d.ts"

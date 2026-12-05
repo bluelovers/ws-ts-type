@@ -32,6 +32,7 @@
   "spec/record/empty-test-d.ts": {},
   "spec/record/enum.test-d.ts": {},
   "spec/record/merge.ts": {},
+  "spec/record/optional-never.test-d.ts": {},
   "spec/record/pick-one.test-d.ts": {},
   "retired/outcompeted/logic/any-unknown.ts": {
     "ITSLogic_IsUnknown001": "export type ITSLogic_IsUnknown001<T, Y = true, N = false> = ",
