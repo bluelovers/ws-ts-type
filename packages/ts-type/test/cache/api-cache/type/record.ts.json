@@ -15,8 +15,10 @@
     "ITSPickExtra": "export type ITSPickExtra<T, RK extends keyof T, PK extends E",
     "ITSPickExtra2": "export type ITSPickExtra2<T, PK extends keyof T, RK extends ",
     "ITSPickAndPartialOther": "export type ITSPickAndPartialOther<T, RK extends keyof T, PK",
+    "ITSPickAndNeverOther": "export type ITSPickAndNeverOther<T, K extends keyof T, V = n",
     "ITSRequiredWith": "export type ITSRequiredWith<T, K extends keyof T> = ITSLogic",
     "ITSPartialWith": "export type ITSPartialWith<T, K extends keyof T> = ITSLogicI",
+    "ITSNeverWith": "export type ITSNeverWith<T, PK extends keyof T, V = never> =",
     "ITSRequireAtLeastOne": "export type ITSRequireAtLeastOne<T, Keys extends keyof T = k",
     "ITSRequireOnlyOne": "export type ITSRequireOnlyOne<T, Keys extends keyof T = keyo",
     "ITSRecordWithKeysFrom": "export type ITSRecordWithKeysFrom<T extends object, V = unkn"
