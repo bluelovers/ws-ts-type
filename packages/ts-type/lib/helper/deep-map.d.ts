@@ -39,7 +39,7 @@ import { ITSArrayListMaybeReadonly } from '../type/base';
  * type PartialUser = ITSDeepPartial<User>;
  * // { name?: string; profile?: { age?: number; } }
  */
-export type ITSDeepPartial<T> = T extends object ? T extends ITSArrayListMaybeReadonly<any> ? T : {
+export type ITSDeepPartial<T> = T extends object ? T extends ITSArrayListMaybeReadonly<infer U> ? ITSArrayListMaybeReadonly<ITSDeepPartial<U>> : {
     [K in keyof T]?: ITSDeepPartial<T[K]>;
 } : T;
 /**
@@ -51,6 +51,6 @@ export type ITSDeepPartial<T> = T extends object ? T extends ITSArrayListMaybeRe
  * type RequiredUser = ITSDeepRequired<User>;
  * // { name: string; profile: { age: number; } }
  */
-export type ITSDeepRequired<T> = T extends object ? T extends ITSArrayListMaybeReadonly<any> ? T : {
+export type ITSDeepRequired<T> = T extends object ? T extends ITSArrayListMaybeReadonly<infer U> ? ITSArrayListMaybeReadonly<ITSDeepRequired<U>> : {
     [K in keyof T]-?: ITSDeepRequired<T[K]>;
 } : T;

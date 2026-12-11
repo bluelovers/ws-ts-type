@@ -1,3 +1,4 @@
+export * from './assertion/assertion';
 export * from './generic';
 export * from './helper';
 export * from './helper/array/readonly';
