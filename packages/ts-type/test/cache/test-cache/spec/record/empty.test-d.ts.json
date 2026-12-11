@@ -1,0 +1,8 @@
+{
+  "type": {},
+  "references": {
+    "ITSEmptyTuple": [
+      "type/tuple/empty.ts"
+    ]
+  }
+}

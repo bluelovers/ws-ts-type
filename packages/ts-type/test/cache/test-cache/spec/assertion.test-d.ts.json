@@ -1,0 +1,17 @@
+{
+  "type": {},
+  "references": {
+    "ITSLogic_AssertEqual": [
+      "assertion/assertion.ts"
+    ],
+    "ITSAssert_ExpectNever": [
+      "assertion/assertion.ts"
+    ],
+    "_ITSAssert_Assert": [
+      "assertion/assertion.ts"
+    ],
+    "ITSAssert_ExpectTrue": [
+      "assertion/assertion.ts"
+    ]
+  }
+}

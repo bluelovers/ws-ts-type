@@ -160,6 +160,20 @@
         "helper/overwrite.ts"
       ]
     },
+    "spec/assertion.test-d.ts": {
+      "ITSLogic_AssertEqual": [
+        "assertion/assertion.ts"
+      ],
+      "ITSAssert_ExpectNever": [
+        "assertion/assertion.ts"
+      ],
+      "_ITSAssert_Assert": [
+        "assertion/assertion.ts"
+      ],
+      "ITSAssert_ExpectTrue": [
+        "assertion/assertion.ts"
+      ]
+    },
     "demo/tuple/value.ts": {
       "ITSValueOfArray": [
         "helper/key-value.ts"
@@ -239,7 +253,7 @@
         "logic/union/index.ts"
       ]
     },
-    "spec/record/empty-test-d.ts": {
+    "spec/record/empty.test-d.ts": {
       "ITSEmptyTuple": [
         "type/tuple/empty.ts"
       ]
@@ -533,6 +547,18 @@
     "ITSKeyofBothDiff": [
       "demo/same.ts"
     ],
+    "ITSLogic_AssertEqual": [
+      "spec/assertion.test-d.ts"
+    ],
+    "ITSAssert_ExpectNever": [
+      "spec/assertion.test-d.ts"
+    ],
+    "_ITSAssert_Assert": [
+      "spec/assertion.test-d.ts"
+    ],
+    "ITSAssert_ExpectTrue": [
+      "spec/assertion.test-d.ts"
+    ],
     "ITSValueOfArray": [
       "demo/tuple/value.ts"
     ],
@@ -593,7 +619,7 @@
       "spec/logic/union.test-d.ts"
     ],
     "ITSEmptyTuple": [
-      "spec/record/empty-test-d.ts"
+      "spec/record/empty.test-d.ts"
     ],
     "ITSPick": [
       "spec/record/enum.test-d.ts"

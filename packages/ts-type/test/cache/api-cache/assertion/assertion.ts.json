@@ -1,0 +1,10 @@
+{
+  "type": {
+    "ITSLogic_AssertEqual": "export type ITSLogic_AssertEqual<T, U, Y = true, N = false> ",
+    "ITSAssert_ExpectNever": "export type ITSAssert_ExpectNever<T extends never> = T;",
+    "_ITSAssert_Assert": "export type _ITSAssert_Assert<T extends true> = T;",
+    "ITSAssert_ExpectTrue": "export type ITSAssert_ExpectTrue<T extends true> = ITSLogic_",
+    "ITSAssert_ExpectFalse": "export type ITSAssert_ExpectFalse<T extends false> = ITSLogi"
+  },
+  "references": {}
+}
