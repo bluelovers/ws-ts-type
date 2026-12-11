@@ -3,6 +3,25 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.0.25](https://github.com/bluelovers/ws-ts-type/compare/ts-type@3.0.24...ts-type@3.0.25) (2026-12-11)
+
+
+
+### ✨　Features
+
+* **ts-type:** 新增類型斷言工具並優化深層映射邏輯 ([7bb9c1e](https://github.com/bluelovers/ws-ts-type/commit/7bb9c1e754354a6db9938271d6102e18d7b5e248))
+
+
+### 🚨　Tests
+
+* **cache:** api-cache ITSAssert_ExpectFalse|ITSAssert_ExpectNever|ITSAssert_ExpectTrue|ITSLogic_AssertEqual|_ITSAssert_Assert ([97af8a4](https://github.com/bluelovers/ws-ts-type/commit/97af8a4a1e7962c2d40ccfea7b9aa433a6009931))
+
+
+### 🛠　Build System
+
+* **release:** +assertion/assertion.ts|~helper/deep-map.ts|ITSAssert_ExpectFalse|ITSAssert_ExpectNever|ITSAssert_ExpectTrue... ([54bdbe4](https://github.com/bluelovers/ws-ts-type/commit/54bdbe4b75f1de9e788439b0760ec6316fd16a44))
+
+
 ## [3.0.24](https://github.com/bluelovers/ws-ts-type/compare/ts-type@3.0.23...ts-type@3.0.24) (2026-12-05)
 
 
