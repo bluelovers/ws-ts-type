@@ -23,7 +23,7 @@ import { ITSArrayListMaybeReadonly } from '../type/base';
 // export type ITSDeepMap<T, F> = never;
 
 // 保留原始實現作為參考 / Keep original implementation for reference
-// export type ITSDeepMap<T, F> = T extends object 
+// export type ITSDeepMap<T, F> = T extends object
 // 	? T extends ITSArrayListMaybeReadonly<any>
 // 		? T
 // 		: {
@@ -46,7 +46,7 @@ import { ITSArrayListMaybeReadonly } from '../type/base';
 // export type ITSDeepMapWithArrays<T, F> = never;
 
 // 保留原始實現作為參考 / Keep original implementation for reference
-// export type ITSDeepMapWithArrays<T, F extends (x: any) => any> = T extends object 
+// export type ITSDeepMapWithArrays<T, F extends (x: any) => any> = T extends object
 // 	? T extends ITSArrayListMaybeReadonly<any>
 // 		? F<T>
 // 		: {
@@ -64,8 +64,8 @@ import { ITSArrayListMaybeReadonly } from '../type/base';
  * // { name?: string; profile?: { age?: number; } }
  */
 export type ITSDeepPartial<T> = T extends object
-	? T extends ITSArrayListMaybeReadonly<any>
-		? T
+	? T extends ITSArrayListMaybeReadonly<infer U>
+		? ITSArrayListMaybeReadonly<ITSDeepPartial<U>>
 		: {
 			[K in keyof T]?: ITSDeepPartial<T[K]>;
 		}
@@ -81,8 +81,8 @@ export type ITSDeepPartial<T> = T extends object
  * // { name: string; profile: { age: number; } }
  */
 export type ITSDeepRequired<T> = T extends object
-	? T extends ITSArrayListMaybeReadonly<any>
-		? T
+	? T extends ITSArrayListMaybeReadonly<infer U>
+		? ITSArrayListMaybeReadonly<ITSDeepRequired<U>>
 		: {
 			[K in keyof T]-?: ITSDeepRequired<T[K]>;
 		}
