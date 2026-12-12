@@ -183,6 +183,8 @@ export type ITSPickExtra<T, RK extends keyof T, PK extends Exclude<keyof T, RK> 
 	ITSRequiredPick<T, RK>
 	& ITSPartialPick<T, PK>;
 
+export type { ITSPickExtra as ITSPickRequiredAndPartialOther };
+
 /**
  * 複製類型並將指定鍵Pk設為可選，其他鍵Rk設為必填（與 ITSPickExtra 相反）
  * Clone a type and mark specified keys as Partial, other keys as Required (opposite of ITSPickExtra)
@@ -195,6 +197,8 @@ export type ITSPickExtra<T, RK extends keyof T, PK extends Exclude<keyof T, RK> 
 export type ITSPickExtra2<T, PK extends keyof T, RK extends Exclude<keyof T, PK> = Exclude<keyof T, PK>> =
 	ITSRequiredPick<T, RK>
 	& ITSPartialPick<T, PK>;
+
+export type { ITSPickExtra2 as ITSPickPartialAndRequiredOther };
 
 /**
  * 保留指定鍵不變（維持原本的必選/可選/唯讀屬性），其他鍵變為可選
