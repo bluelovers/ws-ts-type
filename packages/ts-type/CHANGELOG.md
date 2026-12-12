@@ -3,6 +3,35 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.0.28](https://github.com/bluelovers/ws-ts-type/compare/ts-type@3.0.27...ts-type@3.0.28) (2026-12-12)
+
+
+### BREAKING CHANGES
+
+* **ts-type:** 重構 omit-index.ts 的型別運算邏輯
+
+
+
+### 🐛　Bug Fixes
+
+* **ts-type:** 重構 omit-index.ts 的型別運算邏輯 ([a5962c8](https://github.com/bluelovers/ws-ts-type/commit/a5962c8bf9acafa9890fbd8afc87e65113f4f958))
+
+
+### 🚨　Tests
+
+* **cache:** api-cache update ([7778c8d](https://github.com/bluelovers/ws-ts-type/commit/7778c8d5378a4577a88e8a500826d38a3187e7cd))
+
+
+### 🛠　Build System
+
+* **release:** ~helper/record/omit-index.ts ([be29665](https://github.com/bluelovers/ws-ts-type/commit/be296656a795b372b95344150b3b5dcba0580a02))
+
+
+### ♻️　Chores
+
+* **test:** 減少 commit 訊息摘要中顯示的檔案數量上限 ([d5e378a](https://github.com/bluelovers/ws-ts-type/commit/d5e378a7ce9bbce3e97439fbc12212ab05549a64))
+
+
 ## [3.0.27](https://github.com/bluelovers/ws-ts-type/compare/ts-type@3.0.26...ts-type@3.0.27) (2026-12-12)
 
 
