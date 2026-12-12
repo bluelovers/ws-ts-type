@@ -64,7 +64,9 @@ packages/ts-type
 | `test-cache/` | 每個 test 檔的快照 `{ type, references }`，`references` 為該檔引用的 lib 定義 `{ 類型名: [lib 檔] }` |
 | `test-lib-references.json` | `referencedByFile`（test 檔 → 引用的 lib 定義）與 `referencedByType`（lib 定義 → 引用它的 test 檔列表） |
 
-- **快速查找 API**：需要快速查找 lib 內的 API（`export type`）時，直接讀取 `packages/ts-type/test/cache/api-file-type-map.json`，無需自行掃描 `lib` 目錄。
+- **API 探索一律先查快取（強制）**：尋找 lib 內既有 API／型別（`export type`）的**定義位置或簽章**時，一律先讀取 `packages/ts-type/test/cache/api-file-type-map.json` 定位所在 `.ts` 檔，再直接讀取該 `.ts` 檔；**禁止以 `grep`／`glob` 掃描 `lib` 目錄作為尋找 API 的手段**。「找某個型別定義在哪」同樣屬 API 探索，不因目標是單一型別而豁免。
+  - 僅在源碼**內容**搜尋（如查使用處、比對重複邏輯）時才可 `grep`，且結果必須排除宣告檔：`*.ts` 模式會一併命中 `.d.ts`，須過濾後只採用 `lib/**/*.ts` 中的非 `.d.ts` 檔。
+  - 快取缺失或疑似過期時，先回報使用者，不得改以自行掃描 `lib` 作為替代。
 - `node --run build-api-cache` 可重建 api 快取；**除非有必要（如快取過期、新增型別後需同步），否則不要執行**，不得將其當作讀取快取前的必要操作。
 
 ## 注意事項
