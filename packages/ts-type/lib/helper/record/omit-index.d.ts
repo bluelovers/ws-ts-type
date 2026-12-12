@@ -1,11 +1,4 @@
 /**
- * 索引簽名移除工具
- * Index Signature Removal Utilities
- *
- * 提供移除物件索引簽名的工具類型
- * Provides utility types for removing object index signatures
- */
-/**
  * 移除索引簽名
  * Remove index signature
  *
@@ -22,7 +15,9 @@
  * type WithoutIndex = ITSOmitIndexSignatures<WithIndex>;
  * // type WithoutIndex = { name: string }
  */
-export type ITSOmitIndexSignatures<T> = Pick<T, keyof ITSKnownKeys<T>>;
+export type ITSOmitIndexSignatures<T> = {
+    [K in keyof T as string extends K ? never : number extends K ? never : symbol extends K ? never : K]: T[K];
+};
 /**
  * 取得已知的鍵（排除索引簽名）
  * Get known keys (excluding index signature)
@@ -35,6 +30,4 @@ export type ITSOmitIndexSignatures<T> = Pick<T, keyof ITSKnownKeys<T>>;
  * type Keys = ITSKnownKeys<WithIndex>;
  * // type Keys = "name"
  */
-export type ITSKnownKeys<T extends Record<any, any>> = {
-    [K in keyof T as string extends K ? never : number extends K ? never : symbol extends K ? never : K]: T[K];
-};
+export type ITSKnownKeys<T> = keyof ITSOmitIndexSignatures<T>;
