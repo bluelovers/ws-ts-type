@@ -3,6 +3,25 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.0.27](https://github.com/bluelovers/ws-ts-type/compare/ts-type@3.0.26...ts-type@3.0.27) (2026-12-12)
+
+
+
+### 📦　Code Refactoring
+
+* **ts-type:** 優化 omit-index.ts 的型別實作邏輯 ([045ba6f](https://github.com/bluelovers/ws-ts-type/commit/045ba6fa670be2dfc6ba7c3cd3e58b72fcb311e6))
+
+
+### 📚　Documentation
+
+* **docs:** 建立已淘汰實作的存放規範與分類說明 ([0ca3cdf](https://github.com/bluelovers/ws-ts-type/commit/0ca3cdf17341f5a64a0d13604063b2fad4a415c6))
+
+
+### 🚨　Tests
+
+* **cache:** api-cache -ITSKnownKeys2 ([352b1f7](https://github.com/bluelovers/ws-ts-type/commit/352b1f77059322d9aa1c6f36c72d5aa0a5943480))
+
+
 ## [3.0.26](https://github.com/bluelovers/ws-ts-type/compare/ts-type@3.0.25...ts-type@3.0.26) (2026-12-12)
 
 

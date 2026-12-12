@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.0.30](https://github.com/bluelovers/ws-ts-type/compare/@ts-type/is-array@1.0.29...@ts-type/is-array@1.0.30) (2026-12-12)
+
+**Note:** Version bump only for package @ts-type/is-array
+
+
+
+
+
 ## [1.0.29](https://github.com/bluelovers/ws-ts-type/compare/@ts-type/is-array@1.0.28...@ts-type/is-array@1.0.29) (2026-12-12)
 
 **Note:** Version bump only for package @ts-type/is-array
