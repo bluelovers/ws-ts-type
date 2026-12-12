@@ -280,7 +280,7 @@
     "type/iterator.ts": "848f1f074a565ff659932071fcdb33cd0dd74741",
     "type/promise.ts": "580237c5fea0d925d8b4d726eac11cae8eb86654",
     "type/proxy.ts": "36f00a88f8e7d1533cae5546abee38b41935b7f7",
-    "type/record.ts": "94f8d72d1e604f76a97078e984a96c1b4aae25d8",
+    "type/record.ts": "c63cbe948ed098340d700a7dea431121b32dc6fc",
     "type/record/empty.ts": "54f942d5bfc362f43977223b3e69c3373d4bde0c",
     "type/record/enum.ts": "5cc9b4791f6db8156bf68fdc253c946ca676a66d",
     "type/record/partial.ts": "fbf2b6196e8f20928636e7b0ba9935326ee0faca",
