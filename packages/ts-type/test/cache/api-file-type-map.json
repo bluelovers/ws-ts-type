@@ -222,8 +222,8 @@
     "ITSRefineOverrideTypeWithAllKey": "export type ITSRefineOverrideTypeWithAllKey<T1 extends (keyo"
   },
   "helper/record/omit-index.ts": {
-    "ITSOmitIndexSignatures": "export type ITSOmitIndexSignatures<T> = Pick<T, keyof ITSKno",
-    "ITSKnownKeys": "export type ITSKnownKeys<T extends Record<any, any>> = {"
+    "ITSOmitIndexSignatures": "export type ITSOmitIndexSignatures<T> = {",
+    "ITSKnownKeys": "export type ITSKnownKeys<T> = keyof ITSOmitIndexSignatures<T"
   },
   "helper/record/partial.ts": {
     "ITSKeyIsPartialOfRecord": "export type ITSKeyIsPartialOfRecord<T, K extends keyof T> = "

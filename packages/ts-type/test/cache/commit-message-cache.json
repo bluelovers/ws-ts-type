@@ -255,7 +255,7 @@
     "helper/record/enum.ts": "463a8900ff41af8f3750f5b48a65edafeaad1b25",
     "helper/record/member.ts": "5a2b0aaef71ca248654416c2c4bc8e6210f6b693",
     "helper/record/merge-refine.ts": "a68d291fe2728467d3ca787f06e3b7f32ca0032b",
-    "helper/record/omit-index.ts": "4b647fe6647f83a91317d71e6cec8daaa5a7b400",
+    "helper/record/omit-index.ts": "ae4c825ce159825e096d4a8bd4dcbc458c533c7b",
     "helper/record/partial.ts": "82dad45b7627e9ec6c79e7b4b78b0ae6923604cc",
     "helper/record/pick-one.ts": "616f5d5f4019bc324aebc4e14d4903ec9d633678",
     "helper/record/pick-type.ts": "27e0dd17403bf61b1dbe70bb28670a17721cc82d",
