@@ -12,7 +12,7 @@ const MESSAGE_CACHE_PATH = join(__TEST_CACHE, 'commit-message-cache.json');
 const LIB_PATH = join(__ROOT, 'lib');
 
 /** 訊息項目（subject 與 body 的 files）最多顯示前 N 項並以 `...` 省略，避免過度瑣碎 */
-const SUBJECT_MAX_ITEMS = 5;
+const SUBJECT_MAX_ITEMS = 3;
 
 interface ICommitMessageCache {
 	apiTypes?: string[];
