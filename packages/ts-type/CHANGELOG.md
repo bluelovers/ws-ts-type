@@ -3,6 +3,25 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.0.26](https://github.com/bluelovers/ws-ts-type/compare/ts-type@3.0.25...ts-type@3.0.26) (2026-12-12)
+
+
+
+### 📦　Code Refactoring
+
+* **ts-type:** 為 ITSPickExtra 與 ITSPickExtra2 增加別名 ([b026289](https://github.com/bluelovers/ws-ts-type/commit/b026289ecf4d1b8bbd1e6813acd20fa3ec9b78a9))
+
+
+### 🚨　Tests
+
+* **cache:** api-cache update ([a04267e](https://github.com/bluelovers/ws-ts-type/commit/a04267e41065f84ada2494196c92aa336192bcc2))
+
+
+### 🛠　Build System
+
+* **release:** ~type/record.ts ([8ff751c](https://github.com/bluelovers/ws-ts-type/commit/8ff751c991d7eba84dc5d6fe08180dda7e57ed58))
+
+
 ## [3.0.25](https://github.com/bluelovers/ws-ts-type/compare/ts-type@3.0.24...ts-type@3.0.25) (2026-12-11)
 
 
