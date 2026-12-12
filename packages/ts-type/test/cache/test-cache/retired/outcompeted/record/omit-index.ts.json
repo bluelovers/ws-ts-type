@@ -1,0 +1,12 @@
+{
+  "type": {
+    "ITSOmitIndexSignatures1": "export type ITSOmitIndexSignatures1<T extends Record<any, an",
+    "ITSKnownKeys1": "export type ITSKnownKeys1<T extends Record<any, any>> = keyo",
+    "ITSKnownKeys2": "export type ITSKnownKeys2<T> = {"
+  },
+  "references": {
+    "ITSKnownKeys": [
+      "helper/record/omit-index.ts"
+    ]
+  }
+}

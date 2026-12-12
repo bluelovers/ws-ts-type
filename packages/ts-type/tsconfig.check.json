@@ -3,7 +3,8 @@
   "compilerOptions": {
     "module": "node16",
     "skipLibCheck": true,
-    "emitDeclarationOnly": true
+    "emitDeclarationOnly": true,
+    "ignoreDeprecations": "6.0"
   },
   "include": [
     "**/*.test-d.ts",

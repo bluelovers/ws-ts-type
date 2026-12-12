@@ -22,9 +22,7 @@
  * type WithoutIndex = ITSOmitIndexSignatures<WithIndex>;
  * // type WithoutIndex = { name: string }
  */
-export type ITSOmitIndexSignatures<T extends Record<any, any>> = {
-    [K in keyof T as string extends K ? never : number extends K ? never : K]: T[K];
-};
+export type ITSOmitIndexSignatures<T> = Pick<T, keyof ITSKnownKeys<T>>;
 /**
  * 取得已知的鍵（排除索引簽名）
  * Get known keys (excluding index signature)
@@ -37,22 +35,6 @@ export type ITSOmitIndexSignatures<T extends Record<any, any>> = {
  * type Keys = ITSKnownKeys<WithIndex>;
  * // type Keys = "name"
  */
-export type ITSKnownKeys<T extends Record<any, any>> = keyof ITSOmitIndexSignatures<T>;
-/**
- * 取得已知的鍵（另一種實現）
- * Get known keys (alternative implementation)
- *
- * @example
- * interface WithIndex {
- *   name: string;
- *   age: number;
- *   [key: string]: any;
- * }
- * type Keys = ITSKnownKeys2<WithIndex>;
- * // type Keys = "name" | "age"
- */
-export type ITSKnownKeys2<T> = {
-    [K in keyof T]: string extends K ? never : number extends K ? never : K;
-} extends {
-    [_ in keyof T]: infer U;
-} ? U : never;
+export type ITSKnownKeys<T extends Record<any, any>> = {
+    [K in keyof T as string extends K ? never : number extends K ? never : symbol extends K ? never : K]: T[K];
+};

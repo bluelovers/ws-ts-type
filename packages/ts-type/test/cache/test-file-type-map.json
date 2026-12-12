@@ -39,6 +39,11 @@
     "ITSLogic_IsUnknown001": "export type ITSLogic_IsUnknown001<T, Y = true, N = false> = ",
     "ITSLogic_IsStrictlyUnknown": "export type ITSLogic_IsStrictlyUnknown<T, Y = true, N = fals"
   },
+  "retired/outcompeted/record/omit-index.ts": {
+    "ITSOmitIndexSignatures1": "export type ITSOmitIndexSignatures1<T extends Record<any, an",
+    "ITSKnownKeys1": "export type ITSKnownKeys1<T extends Record<any, any>> = keyo",
+    "ITSKnownKeys2": "export type ITSKnownKeys2<T> = {"
+  },
   "spec/helper/array/readonly.ts": {},
   "spec/helper/record/merge-refine.test-d.ts": {},
   "spec/helper/record/omit-index.ts": {},

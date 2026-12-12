@@ -24,6 +24,7 @@
   "spec/record/optional-never.test-d.ts",
   "spec/record/pick-one.test-d.ts",
   "retired/outcompeted/logic/any-unknown.ts",
+  "retired/outcompeted/record/omit-index.ts",
   "spec/helper/array/readonly.ts",
   "spec/helper/record/merge-refine.test-d.ts",
   "spec/helper/record/omit-index.ts",

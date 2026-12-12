@@ -319,6 +319,11 @@
         "logic/any.ts"
       ]
     },
+    "retired/outcompeted/record/omit-index.ts": {
+      "ITSKnownKeys": [
+        "helper/record/omit-index.ts"
+      ]
+    },
     "spec/helper/array/readonly.ts": {
       "ITSToReadonlyArray": [
         "helper/array/readonly.ts"
@@ -665,6 +670,10 @@
     "ITSPickOne": [
       "spec/record/pick-one.test-d.ts"
     ],
+    "ITSKnownKeys": [
+      "retired/outcompeted/record/omit-index.ts",
+      "spec/helper/record/omit-index.ts"
+    ],
     "ITSToReadonlyArray": [
       "spec/helper/array/readonly.ts"
     ],
@@ -690,9 +699,6 @@
       "spec/helper/record/merge-refine.test-d.ts"
     ],
     "ITSOmitIndexSignatures": [
-      "spec/helper/record/omit-index.ts"
-    ],
-    "ITSKnownKeys": [
       "spec/helper/record/omit-index.ts"
     ],
     "ITSKeyOfRecordExtractReadonly": [
